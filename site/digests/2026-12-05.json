@@ -1,0 +1,772 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T21:39:46+00:00",
+  "hot_topics": [
+    {
+      "topic": "California consumer rights law mandates human customer service agents",
+      "synthesis": "Starting January 1, 2027, large companies operating in California with at least $500 million in annual revenue will be required to provide customers with a human customer service agent within 15 minutes of a request. The new law also prohibits businesses from misrepresenting chatbots as humans and demands clear disclosures that chatbots are artificially generated.",
+      "item_ids": [
+        "49669821dcd0b7b7",
+        "106410c2dca69b6e"
+      ]
+    },
+    {
+      "topic": "Nvidia CEO Jensen Huang testifies in closed-door hearing",
+      "synthesis": "Nvidia CEO Jensen Huang repeatedly stated \"I do not recall\" and \"I don't know\" over 250 times during nearly 12 hours of closed-door congressional testimony. Newly released transcripts and reports shed light on the extensive questioning as an SEC filing noted ongoing probes into the company.",
+      "item_ids": [
+        "d006ea162dd39591",
+        "feac6797e144c6c1"
+      ]
+    },
+    {
+      "topic": "TSMC expands Arizona chipmaking facilities",
+      "synthesis": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Phoenix, Arizona, with prominent tech leaders and President Donald Trump in attendance. The expansion marks a major push as the company prepares to produce advanced 3-nanometer chips in the US.",
+      "item_ids": [
+        "bb632cf5fb660782",
+        "ff505094a69663ad"
+      ]
+    },
+    {
+      "topic": "The return of the minimalist social app Yo",
+      "synthesis": "The ultra-minimalist messaging app Yo, which originally debuted and shut down in 2014, has made a return. Outlets note how its simple feature set—allowing users to send only the word \"yo\" to friends—feels appealingly quaint in 2026.",
+      "item_ids": [
+        "465d05af9d548c2c",
+        "94988fda4aa3f892"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "49669821dcd0b7b7",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "summary": "Starting January 1, 2027, Californians will have the right to speak to a real, live, actual, embodied,\nhuman\ncustomer service agent. The request must be met within 15 minutes of requesting a human or it can be scheduled within one business day.\nThe new law\n, which only applies to…",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "d2ba314a54e6ffda",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "url": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+      "summary": "A Canadian influencer faced public backlash from the Los Angeles Fire Department and was detained by ICE after filming a stunt in a raft during severe flooding.",
+      "tags": [
+        "influencer",
+        "flooding",
+        "ice"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b85bfd02c76e372e",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Political friction arises in South Africa's Gauteng province as the ANC forms a government despite the DA winning the most votes.",
+      "tags": [
+        "south-africa",
+        "politics",
+        "anc"
+      ],
+      "priority": false
+    },
+    {
+      "id": "2a5c5fc2a7b8888c",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "summary": "Witnesses describe the emotional impact of attending the US military's recent firing squad execution.",
+      "tags": [
+        "execution",
+        "military",
+        "news"
+      ],
+      "priority": false
+    },
+    {
+      "id": "9b18f7252f3eebfb",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "summary": "Mike Waltz is set to take over as White House press secretary in January following a period of transition.",
+      "tags": [
+        "politics",
+        "white-house",
+        "news"
+      ],
+      "priority": false
+    },
+    {
+      "id": "4032e12e9398236b",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "summary": "Greek tax authorities temporarily took government websites offline following a cyber-attack.",
+      "tags": [
+        "greece",
+        "cybersecurity",
+        "hack"
+      ],
+      "priority": false
+    },
+    {
+      "id": "bfbd388db3364282",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "summary": "Hezbollah announced plans to form a political movement following days of protests and escalating tensions in Lebanon.",
+      "tags": [
+        "hezbollah",
+        "lebanon",
+        "politics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "52f6a105642fbe40",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "summary": "State media reported that 26 people died after a lorry caught fire inside a highway tunnel in southern China.",
+      "tags": [
+        "china",
+        "accident",
+        "news"
+      ],
+      "priority": false
+    },
+    {
+      "id": "feac6797e144c6c1",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "434969d8ba3255ff",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Meet the face behind a viral AI chatbot",
+      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+      "summary": "A viral AI chatbot modeled after a real woman has accumulated millions of views across online video platforms.",
+      "tags": [
+        "ai",
+        "chatbot",
+        "viral"
+      ],
+      "priority": false
+    },
+    {
+      "id": "82b146e97b0010b6",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+      "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+      "summary": "A BBC investigation highlights unanswered questions surrounding a couple's tragic limoncello poisoning deaths caused by methanol.",
+      "tags": [
+        "investigation",
+        "poisoning",
+        "news"
+      ],
+      "priority": false
+    },
+    {
+      "id": "9297949878f31041",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "summary": "A US fighter jet pilot was safely rescued after an aircraft went down in the Strait of Hormuz.",
+      "tags": [
+        "military",
+        "aviation",
+        "us"
+      ],
+      "priority": false
+    },
+    {
+      "id": "87d836b75e2e6a70",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
+      "summary": "Severe air pollution in Delhi has forced residents to heavily restrict outdoor activities for young children.",
+      "tags": [
+        "india",
+        "pollution",
+        "health"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b0912ef2fbf3e0bb",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "summary": "A militant attack on the Reko Diq mining project in Pakistan left eight people dead, including three foreign nationals.",
+      "tags": [
+        "pakistan",
+        "attack",
+        "mining"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ba27da180d394666",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Trump renames California forest after film star John Wayne",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "summary": "President Donald Trump renamed the San Bernardino National Forest after actor John Wayne.",
+      "tags": [
+        "politics",
+        "forest",
+        "california"
+      ],
+      "priority": false
+    },
+    {
+      "id": "9db28fcbc8b8dc73",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US military carried out its first execution since 1961, putting the Fort Hood attacker to death by firing squad.",
+      "tags": [
+        "military",
+        "execution",
+        "law"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f3a2fdc0f13b9b48",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Financial experts outline key money management lessons that everyday individuals can learn from Warren Buffett's investment strategies.",
+      "tags": [
+        "finance",
+        "investing",
+        "warren-buffett"
+      ],
+      "priority": false
+    },
+    {
+      "id": "430e4d2988a7eda2",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Why are Cubans scavenging for goods on a beach?",
+      "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+      "summary": "Local residents on the northwestern coast of Cuba have been scavenging for goods that washed up on local beaches.",
+      "tags": [
+        "cuba",
+        "news",
+        "beach"
+      ],
+      "priority": false
+    },
+    {
+      "id": "106410c2dca69b6e",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "California to require businesses to provide customers with human support",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "summary": "Article URL:\nhttps://calmatters.digitaldemocracy.org/bills/b-29278\nComments URL:\nhttps://news.ycombinator.com/item?id=50771319\nPoints: 608\n# Comments: 356",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "d98b28eb144deb90",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "FreeHand",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "summary": "Microsoft has released FreeHand, a new technical project hosted on GitHub.",
+      "tags": [
+        "microsoft",
+        "github",
+        "software"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b0eec6f368d6a031",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "summary": "Google Play Integrity verification protocols are reportedly locking users of alternative operating systems out of functionality.",
+      "tags": [
+        "android",
+        "google",
+        "privacy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "fabd30dd25ba6f76",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": "Anthropic and OpenAI published a joint statement addressing recent advances in cryptography.",
+      "tags": [
+        "ai",
+        "cryptography",
+        "anthropic"
+      ],
+      "priority": false
+    },
+    {
+      "id": "731d76f24fa51364",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "summary": "Mistral introduced Vibe, a new coding agent designed specifically for large codebases.",
+      "tags": [
+        "ai",
+        "coding",
+        "mistral"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5dc242ea52e07684",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "summary": "OpenSSH has updated its codebase to switch the default generated key type to ECDSA NISTP384.",
+      "tags": [
+        "openssh",
+        "security",
+        "linux"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5e6d4874dedd7760",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Why not rewrite ESLint in Rust?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "summary": "A GitHub discussion explores the viability and reasoning behind potentially rewriting ESLint in Rust.",
+      "tags": [
+        "javascript",
+        "rust",
+        "eslint"
+      ],
+      "priority": false
+    },
+    {
+      "id": "0b04e886891727ac",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Your Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "summary": "An online essay reflects on the heavy financial and mental costs associated with capturing human attention.",
+      "tags": [
+        "essay",
+        "attention",
+        "web"
+      ],
+      "priority": false
+    },
+    {
+      "id": "671b0aba0c822c3d",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+      "summary": "In an apology letter ahead of sentencing, Luigi Mangione stated that public admiration toward him is unwarranted.",
+      "tags": [
+        "news",
+        "court",
+        "legal"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ca6a57354538b2c5",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+      "summary": "A Zimbabwean writer's literary award victory faced scrutiny after AI-detection software triggered false writing allegations.",
+      "tags": [
+        "literature",
+        "ai",
+        "bias"
+      ],
+      "priority": false
+    },
+    {
+      "id": "fcff608fc50161de",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+      "summary": "Inland communities in Atlanta continue recovery efforts from flooding originally triggered by Tropical Storm Debby.",
+      "tags": [
+        "weather",
+        "atlanta",
+        "storm"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b3a3657cba0c333a",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
+      "summary": "Manatee County Commissioner George Kruse discussed the local budgetary consequences of constitutional property tax cuts in Florida.",
+      "tags": [
+        "florida",
+        "taxes",
+        "budget"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d170eb2dbc228040",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
+      "url": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+      "summary": "Advocates point to the erroneous deportation of a Nicaraguan migrant to Africa as an example of flaws in rapid removal policies.",
+      "tags": [
+        "immigration",
+        "deportation",
+        "policy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e84a8428cca0f335",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+      "summary": "President Trump issued pardons to several individuals, including influential jazz singer Billie Holiday.",
+      "tags": [
+        "pardon",
+        "politics",
+        "history"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e4964d4849cb064f",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "What an expert in good neighboring wishes you'd do for the folks next door",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
+      "summary": "A community organizer argues that neighborhoods need actively engaged residents rather than passive neighbors.",
+      "tags": [
+        "community",
+        "neighbors",
+        "society"
+      ],
+      "priority": false
+    },
+    {
+      "id": "18926aaed4666c2e",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "summary": "Datasette Lite allows the Datasette Python web application to run entirely inside web browsers using WebAssembly and Pyodide.",
+      "tags": [
+        "python",
+        "webassembly",
+        "datasette"
+      ],
+      "priority": false
+    },
+    {
+      "id": "bd7d1b5b77d245e1",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "summary": "Simon Willison appeared on the Talk Python podcast to discuss Datasette Lite, Python versions, and community events.",
+      "tags": [
+        "python",
+        "podcast",
+        "datasette"
+      ],
+      "priority": false
+    },
+    {
+      "id": "1f323fe85e67a2da",
+      "source": "Slow Boring",
+      "source_type": "substack",
+      "title": "If Wisconsin’s blue trifecta can’t expand Medicaid, who can?",
+      "url": "https://www.slowboring.com/p/if-wisconsins-blue-trifecta-cant",
+      "summary": "Political analysts examine the challenges Democratic leaders face in expanding Medicaid under the Affordable Care Act in states like Wisconsin.",
+      "tags": [
+        "politics",
+        "medicaid",
+        "healthcare"
+      ],
+      "priority": false
+    },
+    {
+      "id": "1ffea769a530520f",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "summary": "Indie developers continue releasing creative applications optimized for the foldable iPhone Duo screen.",
+      "tags": [
+        "apple",
+        "iphone",
+        "apps"
+      ],
+      "priority": false
+    },
+    {
+      "id": "52a3e8627915af98",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "summary": "Nvidia cited issues with its internal leadership and \"tone at the top\" in a new SEC filing explaining a late quarterly report.",
+      "tags": [
+        "nvidia",
+        "sec",
+        "business"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d006ea162dd39591",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "88d3e7e58e77b012",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "OpenAI's annualized revenue reportedly remains around $50 billion amid flat quarterly growth and billing issues.",
+      "tags": [
+        "openai",
+        "revenue",
+        "ai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "9f9228d56612ac18",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "summary": "Pebble's Index 01 smart ring integrates AI agent features and handles notes and reminders.",
+      "tags": [
+        "wearables",
+        "ai",
+        "ring"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ff505094a69663ad",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "dfd498bf141831af",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "summary": "The XGIMI Elfin Flip 4K projector offers impressive picture quality in a compact, budget-friendly package.",
+      "tags": [
+        "projector",
+        "hardware",
+        "review"
+      ],
+      "priority": false
+    },
+    {
+      "id": "94988fda4aa3f892",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "62b11630aee25057",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube announced it is cutting off fully AI-generated tracks from its subscription payouts.",
+      "tags": [
+        "youtube",
+        "ai",
+        "music"
+      ],
+      "priority": false
+    },
+    {
+      "id": "fbc55033d5a03580",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "Warren Buffett Knew Whom to Trust",
+      "url": "https://www.thefp.com/p/warren-buffett-knew-who-to-trust",
+      "summary": "A former law professor recounts how Warren Buffett agreed to let scholars debate his shareholder letters in a book project.",
+      "tags": [
+        "warren-buffett",
+        "law",
+        "publishing"
+      ],
+      "priority": false
+    },
+    {
+      "id": "8b1ea3c9a183a13f",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "A great new app for saving almost anything",
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "summary": "The latest Installer column features recommendations on bookmarking apps, reading materials, and retro media.",
+      "tags": [
+        "software",
+        "recommendations",
+        "apps"
+      ],
+      "priority": false
+    },
+    {
+      "id": "c18d4d7553ca1c76",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "summary": "Chamberlain Group updated its terms of service to claim broad rights over user data captured by MyQ smart devices, potentially for AI training.",
+      "tags": [
+        "smart-home",
+        "privacy",
+        "ai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3a0de03ed43e76fa",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "summary": "Epic Games announced Fortnite Infinite, allowing winning battle royale players to carry their loadouts into subsequent live matches.",
+      "tags": [
+        "gaming",
+        "fortnite",
+        "epic"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ea41531f0ebf41eb",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "summary": "Hallmark's miniature PlayStation console ornament featuring lights and the classic boot sound is currently discounted on Amazon.",
+      "tags": [
+        "playstation",
+        "hallmark",
+        "gadgets"
+      ],
+      "priority": false
+    },
+    {
+      "id": "6e5175ddae4e3ee3",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Solitaire is having a moment",
+      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "summary": "Simple card games like Solitaire are experiencing a resurgence, highlighted by new Apple Arcade titles like Solitaire(ish).",
+      "tags": [
+        "gaming",
+        "solitaire",
+        "apple"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a9f7473627a2e04c",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "summary": "Charl Laubscher of Telepathic Instruments discusses his transition from design firms to creating hardware and virtual synths like Orchid.",
+      "tags": [
+        "music",
+        "synth",
+        "interview"
+      ],
+      "priority": false
+    },
+    {
+      "id": "bb632cf5fb660782",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "summary": "President Donald Trump and TSMC CEO C.C. Wei during the groundbreaking ceremony in Phoenix. | Photo by Alex Wong/Getty Images\nTaiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday,\nCNBC\nand the\nAssociated Press\nreport…",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "465d05af9d548c2c",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "summary": "A decade after it originally shut down, Yo is\nback\n. In 2014, one of the\nsilliest\napps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual\nfeatures\n,…",
+      "tags": [],
+      "priority": false
+    }
+  ],
+  "counts": {
+    "new_items": 73,
+    "summarized": 54,
+    "skipped_promos": 1,
+    "filtered_by_rules": 18,
+    "sources": 9,
+    "email_items_omitted": 0
+  }
+}
