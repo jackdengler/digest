@@ -1,0 +1,786 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T21:34:45+00:00",
+  "hot_topics": [
+    {
+      "topic": "Assassination of Hamas Military Chief in Gaza Strike",
+      "synthesis": "An Israeli strike in Gaza has killed Nafez Sabih, the head of Hamas's military wing. The operation occurs amidst ongoing diplomatic efforts by the Trump administration's Board of Peace to establish a framework for Hamas disarmament and an eventual Israeli withdrawal.",
+      "item_ids": [
+        "6af2e5b1a1edb4bb",
+        "538b97a5ed267e06"
+      ]
+    },
+    {
+      "topic": "Militant Attack on Mining Project in Pakistan",
+      "synthesis": "A militant attack on a mining project in Pakistan's Balochistan region left multiple people dead, including foreign nationals and hostages. Following the incident, Canadian mining company Barrick announced the suspension of its operations at the site.",
+      "item_ids": [
+        "71bfa52a1abdfd86",
+        "e06d6f979698538d"
+      ]
+    },
+    {
+      "topic": "Anniversary of Bondi Beach Shooting Commemorated",
+      "synthesis": "Thousands of people gathered at Bondi Beach in Sydney to mark one year since a deadly mass shooting that occurred during the Jewish festival of Hanukkah.",
+      "item_ids": [
+        "31092279c240c53e",
+        "52d4694fa327304d"
+      ]
+    },
+    {
+      "topic": "Chuck Schumer Announces Retirement from the Senate in 2028",
+      "synthesis": "Incoming Senate majority leader Chuck Schumer announced that he will not seek re-election in 2028, stating that it is time to pass the baton to the next generation.",
+      "item_ids": [
+        "5ba0e018534c3474",
+        "1ad0c0010c0399af"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "edec96a9b830a633",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+      "summary": "Prime Video debuted the full trailer for its upcoming series Vought Rising at CCXP Brazil, showcasing a prequel that follows Supes in the military before the creation of Vought International.",
+      "tags": [
+        "television",
+        "streaming",
+        "prime video"
+      ],
+      "priority": false
+    },
+    {
+      "id": "68ea8e3a6047aba1",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "summary": "Valve's sudden cancellation of the February Steam Next Fest due to review volume has left indie developers scrambling to adjust their financial and marketing plans.",
+      "tags": [
+        "gaming",
+        "steam",
+        "indie"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a71205560da3d17a",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "summary": "An essay explores the growing shift among some young Africans toward individualistic lifestyles and away from traditional family structures.",
+      "tags": [
+        "society",
+        "africa",
+        "culture"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a151a47a08b0df8e",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC interviewed a journalist who witnessed the military execution of Nidal Hasan, 17 years after the Fort Hood shooting.",
+      "tags": [
+        "military",
+        "history",
+        "execution"
+      ],
+      "priority": false
+    },
+    {
+      "id": "05486f803f350f51",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+      "summary": "Marlyne Barrett, known for her roles in Chicago Med and The Wire, passed away at the age of 48 following a brief illness.",
+      "tags": [
+        "obituary",
+        "television",
+        "actor"
+      ],
+      "priority": false
+    },
+    {
+      "id": "31092279c240c53e",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "5ba0e018534c3474",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "4355561b19b52949",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+      "summary": "A local group reported that dozens of people were killed and multiple villages destroyed during attacks in the Nigerian plateau region.",
+      "tags": [
+        "nigeria",
+        "violence",
+        "conflict"
+      ],
+      "priority": false
+    },
+    {
+      "id": "2f9d5d015ab99976",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "summary": "French right-wing politician Marine Le Pen joined Italian Prime Minister Giorgia Meloni at a political festival.",
+      "tags": [
+        "politics",
+        "europe",
+        "france"
+      ],
+      "priority": false
+    },
+    {
+      "id": "2fe7d78b0912def9",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Gambian president wins third term in tight election",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Adama Barrow won a third term as president of Gambia following a closely contested election against Ousainu Darboe.",
+      "tags": [
+        "gambia",
+        "politics",
+        "africa"
+      ],
+      "priority": false
+    },
+    {
+      "id": "6af2e5b1a1edb4bb",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "cdacd2fcc5e8a795",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "summary": "Iranian authorities announced that women will be permitted to obtain motorcycle licenses under the condition that they wear a hijab.",
+      "tags": [
+        "iran",
+        "women",
+        "law"
+      ],
+      "priority": false
+    },
+    {
+      "id": "cdc9d0d71d345e92",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "url": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+      "summary": "Following high-profile congressional scrutiny of tech leaders, major technology companies are reassessing their political strategies as congressional control shifts.",
+      "tags": [
+        "tech",
+        "politics",
+        "congress"
+      ],
+      "priority": false
+    },
+    {
+      "id": "aa3400edeedfb194",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "summary": "New Yorkers marched to honor Liang Jie Cai, an immigrant chef who was fatally attacked in a subway train in November.",
+      "tags": [
+        "nyc",
+        "crime",
+        "community"
+      ],
+      "priority": false
+    },
+    {
+      "id": "52d4694fa327304d",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "072b893948ed7c4d",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Runner hurt in Colombia crash improving, say team",
+      "url": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The support team for runner Mike Humphreys reported that he is showing signs of improvement after being hurt in a crash in Colombia.",
+      "tags": [
+        "sports",
+        "running",
+        "health"
+      ],
+      "priority": false
+    },
+    {
+      "id": "8cf6fdb1a8c8d33a",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "summary": "A 22-year-old surfer named Phillip Davies died following a shark attack off the coast of eastern Australia.",
+      "tags": [
+        "australia",
+        "news",
+        "accident"
+      ],
+      "priority": false
+    },
+    {
+      "id": "40dfff3529179ba1",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "The Pakistani dramas winning fans in India – despite the divide",
+      "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Indian viewers are increasingly watching Pakistani television dramas, finding common cultural connections despite political divisions.",
+      "tags": [
+        "culture",
+        "television",
+        "india"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ff04c8090e02b647",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Multiple tornadoes caused widespread destruction across southern U.S. states including Texas, Arkansas, Louisiana, and Mississippi.",
+      "tags": [
+        "weather",
+        "tornadoes",
+        "usa"
+      ],
+      "priority": false
+    },
+    {
+      "id": "71bfa52a1abdfd86",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "45cd62b0476dbebe",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "summary": "A researcher detailed the process of cracking a mysterious cryptogram displayed in a window in Zürich.",
+      "tags": [
+        "cryptography",
+        "puzzles",
+        "zurich"
+      ],
+      "priority": false
+    },
+    {
+      "id": "88eb2086d77694c5",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "How fast can you break an elliptic curve?",
+      "url": "https://ecdlp.live/",
+      "summary": "A new online resource explores the computational limits and speeds of breaking elliptic curve cryptography.",
+      "tags": [
+        "cryptography",
+        "security",
+        "math"
+      ],
+      "priority": false
+    },
+    {
+      "id": "262d8d88a9b70d51",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "summary": "Intel has confirmed an unfixable Hyper-Threading flaw impacting several of its recent CPU architectures.",
+      "tags": [
+        "hardware",
+        "intel",
+        "security"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5dd2bc237c9becb8",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "summary": "An analysis highlights common user interface anti-patterns and design flaws in applications built around large language models.",
+      "tags": [
+        "ai",
+        "ui",
+        "design"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e6039f47bd6073f0",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "summary": "Commentary suggests that locally hosted language models have advanced to a point where they are adequately powerful for everyday use cases.",
+      "tags": [
+        "ai",
+        "llms",
+        "hardware"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f52844186f4ee1ea",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "summary": "Microsoft announced MAI Transcribe 2.5, presenting advancements in speech recognition technology.",
+      "tags": [
+        "ai",
+        "microsoft",
+        "speech recognition"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f58db1ca0ed4382f",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "summary": "Tencent released an open-source model designed to serve as a reliable research assistant for mathematical tasks.",
+      "tags": [
+        "ai",
+        "open source",
+        "mathematics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d95d72e19f3315ff",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Minisign 2 Is Here",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "summary": "Minisign 2 has been released as a new iteration of the file signing and verification utility.",
+      "tags": [
+        "security",
+        "software",
+        "tools"
+      ],
+      "priority": false
+    },
+    {
+      "id": "181d0b73f788f934",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+      "summary": "Twelve years after its collapse, bankrupt cryptocurrency exchange Mt. Gox has still not finished repaying all of its creditors.",
+      "tags": [
+        "crypto",
+        "finance",
+        "mt gox"
+      ],
+      "priority": false
+    },
+    {
+      "id": "654a0cc0c5fd3991",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "summary": "OpenBridge has been introduced as a modern standard designed for industrial user interfaces.",
+      "tags": [
+        "industrial",
+        "ui",
+        "standards"
+      ],
+      "priority": false
+    },
+    {
+      "id": "6bb4705c6cbfd1d4",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "summary": "OpenSSH has added commit support for composite ML-DSA 87 and ECDSA p384 post-quantum algorithms.",
+      "tags": [
+        "security",
+        "openssh",
+        "cryptography"
+      ],
+      "priority": false
+    },
+    {
+      "id": "70ce2e70c5d83fc4",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "summary": "An essay discusses the architectural limitations and scaling challenges associated with long-term memory systems for AI agents.",
+      "tags": [
+        "ai",
+        "agents",
+        "architecture"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d83e2a335756f90c",
+      "source": "Noahpinion",
+      "source_type": "substack",
+      "title": "A requiem for Bitcoin",
+      "url": "https://www.noahpinion.blog/p/a-requiem-for-bitcoin",
+      "summary": "An opinion piece reflects on the history of Bitcoin, arguing that macroeconomic narratives surrounding cryptocurrency were flawed and that its speculative era has cooled.",
+      "tags": [
+        "crypto",
+        "bitcoin",
+        "finance"
+      ],
+      "priority": false
+    },
+    {
+      "id": "803763dc2a949a67",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+      "summary": "A skyscraper in Riyadh, Saudi Arabia, was struck in an attack claimed by Iran-backed Houthi rebels from Yemen.",
+      "tags": [
+        "saudi arabia",
+        "yemen",
+        "conflict"
+      ],
+      "priority": false
+    },
+    {
+      "id": "1558c100f639f86e",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "California could be the first state to require standards for powerful AI models",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+      "summary": "California lawmakers passed legislation requiring developers of powerful AI models to conduct safety tests to mitigate catastrophic risks.",
+      "tags": [
+        "ai",
+        "regulation",
+        "california"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e06d6f979698538d",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+      "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans\n(Image credit: Arshad Butt)",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "571094f68e50e1f5",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
+      "summary": "Researchers have discovered that an immune protein found in iguanas demonstrates strong antiviral properties against West Nile, dengue, and yellow fever viruses.",
+      "tags": [
+        "science",
+        "health",
+        "biology"
+      ],
+      "priority": false
+    },
+    {
+      "id": "bc8f190556166aa4",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
+      "summary": "A severely injured former ISIS fighter has returned to Minneapolis to rebuild his life and assist U.S. authorities.",
+      "tags": [
+        "security",
+        "usa",
+        "profile"
+      ],
+      "priority": false
+    },
+    {
+      "id": "fd8c73eeb12e9485",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+      "summary": "A traffic tunnel fire in southeastern China resulted in the deaths of 26 passengers aboard a long-distance bus.",
+      "tags": [
+        "china",
+        "accident",
+        "news"
+      ],
+      "priority": false
+    },
+    {
+      "id": "6176677266bb5ce6",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+      "summary": "Israeli opposition leader Gadi Eisenkot secured sufficient backing to form a coalition government and stand for a Knesset vote to become prime minister.",
+      "tags": [
+        "israel",
+        "politics",
+        "government"
+      ],
+      "priority": false
+    },
+    {
+      "id": "538b97a5ed267e06",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Israeli strike kills Hamas military chief in Gaza",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+      "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.\n(Image credit: Anas Baba)",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "04ad4cf32e5be777",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+      "summary": "A new trading system known as \"23/5\" allows extended stock trading from Sunday evening through Friday evening, though many Wall Street participants are hesitant.",
+      "tags": [
+        "finance",
+        "stocks",
+        "trading"
+      ],
+      "priority": false
+    },
+    {
+      "id": "1ad0c0010c0399af",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "​Democratic leader Chuck Schumer to retire at the end of 2028",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+      "summary": "Schumer said in a Sunday speech that it was time to \"pass the baton\" to the next generation.\n(Image credit: Ryan Murphy)",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "31f8afb6bef72241",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "summary": "Simon Willison demonstrated Datasette Agent, an AI assistant built to help analyze and annotate data stored within SQLite databases.",
+      "tags": [
+        "ai",
+        "sqlite",
+        "datasette"
+      ],
+      "priority": false
+    },
+    {
+      "id": "325e63f520c89909",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "summary": "The release of datasette-llm 0.2a0 adds a native subcommand to integrate standard LLM configuration tools directly into Datasette.",
+      "tags": [
+        "ai",
+        "sqlite",
+        "python"
+      ],
+      "priority": false
+    },
+    {
+      "id": "c7af0af9b178f241",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "summary": "U.S. Attorney General Todd Blanche defended Nvidia during appearance on Sunday news shows, stating he does not believe the company committed crimes.",
+      "tags": [
+        "law",
+        "nvidia",
+        "politics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a7b7413c39405561",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "summary": "Various copycat features have emerged for users seeking alternatives after the release of annual personal statistics recaps like Spotify Wrapped.",
+      "tags": [
+        "streaming",
+        "music",
+        "apps"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3ed0b29aa4b6beb6",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "summary": "Pangram CEO Max Spero acknowledged that his startup's AI detection tool should not be considered infallible.",
+      "tags": [
+        "ai",
+        "startups",
+        "security"
+      ],
+      "priority": false
+    },
+    {
+      "id": "969839302a347668",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "summary": "Saturday Night Live lampooned the recent Senate hearing involving Nvidia CEO Jensen Huang.",
+      "tags": [
+        "comedy",
+        "television",
+        "ai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "904c933cc25657e4",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "summary": "The Motional CEO discussed the future of transportation, autonomous vehicles, and Hyundai's role in scaling robotaxis.",
+      "tags": [
+        "mobility",
+        "robotaxis",
+        "ai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ec6bbb806d7d1065",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "summary": "Reports suggest Apple may bundle standalone apps with its own AI agents to integrate with Siri rather than creating a dedicated App Store section.",
+      "tags": [
+        "apple",
+        "ai",
+        "siri"
+      ],
+      "priority": false
+    },
+    {
+      "id": "18b6c7bdd4ff99f4",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "summary": "Framework's updated 12-inch convertible laptop features Intel Wildcat Lake chips and improved battery life, offering a streamlined experience on Linux.",
+      "tags": [
+        "hardware",
+        "laptops",
+        "linux"
+      ],
+      "priority": false
+    },
+    {
+      "id": "78025417d74764ad",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "The uncredited father of the CD has died",
+      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+      "summary": "James T. Russell, the inventor who patented optical music storage and digital error correction in 1970, has passed away.",
+      "tags": [
+        "history",
+        "technology",
+        "music"
+      ],
+      "priority": false
+    },
+    {
+      "id": "2844ab26f3074dfe",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "There are too many yearly app recaps",
+      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+      "summary": "This item is a duplicate column text regarding year-end app recaps.",
+      "tags": [
+        "tech",
+        "column",
+        "trends"
+      ],
+      "priority": false
+    },
+    {
+      "id": "4982e8328b5e7327",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "summary": "YouTube is demonetizing fully AI-generated music tracks from subscription payouts and introducing a new likeness detection tool for singing voices.",
+      "tags": [
+        "youtube",
+        "ai",
+        "music"
+      ],
+      "priority": false
+    }
+  ],
+  "counts": {
+    "new_items": 62,
+    "summarized": 55,
+    "skipped_promos": 2,
+    "filtered_by_rules": 5,
+    "sources": 8,
+    "email_items_omitted": 0
+  }
+}
