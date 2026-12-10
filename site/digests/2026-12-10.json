@@ -1,0 +1,1174 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T04:49:33+00:00",
+  "hot_topics": [
+    {
+      "topic": "Nvidia chip export controls and legal scrutiny",
+      "synthesis": "The US Department of Justice has unsealed texts and taken steps to prosecute individuals, including executives connected to Megaspeed, for allegedly conspiring to smuggle Nvidia chips into China in violation of export controls. Meanwhile, Nvidia's official filings reveal growing warnings about its business issues, such as compliance challenges and sales in China.",
+      "item_ids": [
+        "32aee1e94dc301ff",
+        "1e73030570eb336e"
+      ]
+    },
+    {
+      "topic": "Federal Reserve interest rate hike",
+      "synthesis": "The Federal Reserve has raised its key interest rate despite pressure and criticism from President Trump, who argued that lower rates would help the government pay down its debt.",
+      "item_ids": [
+        "f2593dc933c5242f",
+        "b0cbdc2617d5f624"
+      ]
+    },
+    {
+      "topic": "Ukraine policy tensions and Zelenskyy comments",
+      "synthesis": "President Volodymyr Zelenskyy accused the Trump administration in an interview of not wanting Ukraine to win its war against Russia. In response, US officials such as Marco Rubio criticized Zelenskyy, calling him 'ungrateful' for questioning US support.",
+      "item_ids": [
+        "b8912567b489cd4b",
+        "bc6d158e00588b58"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "745ab21c90261f75",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
+      "summary": "A trial has begun for a special forces soldier accused of using classified military data to make over $400,000 via insider trading on Polymarket.",
+      "tags": [
+        "prediction-markets",
+        "legal",
+        "insider-trading"
+      ],
+      "priority": false
+    },
+    {
+      "id": "c76817dd6663c0fb",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "summary": "A new ancient DNA study reveals that European dog breed lineages began splitting off in the high Middle Ages rather than purely during 19th-century formalization.",
+      "tags": [
+        "science",
+        "dogs",
+        "genetics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "8bcd754de09ec056",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Google will spin up quantum computer at MIT in 2028",
+      "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+      "summary": "Google and MIT announced a deal to build Google's first on-premises quantum computer at MIT's Quantum Systems Laboratory, with an expected online date of 2028.",
+      "tags": [
+        "google",
+        "quantum-computing",
+        "mit"
+      ],
+      "priority": false
+    },
+    {
+      "id": "dbc5e7cf7c7304ee",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Kodak revives microfilm production as analog backup with 500-year shelf life",
+      "url": "https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/",
+      "summary": "Eastman Kodak is reviving microfilm manufacturing, offering a stable physical archive format with a shelf life of up to 500 years.",
+      "tags": [
+        "kodak",
+        "archiving",
+        "hardware"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ffcf35740aa870e2",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Microsoft finally addresses years of complaints about Windows Search",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+      "summary": "Microsoft has rebuilt Windows 11 Search with the KB5135566 update to address years of complaints regarding sluggishness, web-result clutter, and priority given to Bing over local files.",
+      "tags": [
+        "windows",
+        "microsoft",
+        "software"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b811870d51208dd1",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+      "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+      "summary": "Blue Origin's launch complex has been heavily reconstructed following a catastrophic New Glenn rocket explosion earlier in the year.",
+      "tags": [
+        "space",
+        "blue-origin",
+        "rockets"
+      ],
+      "priority": false
+    },
+    {
+      "id": "32aee1e94dc301ff",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "summary": "The US has begun prosecuting three men accused of helping Megaspeed and other companies illegally smuggle Nvidia chips into China.",
+      "tags": [
+        "nvidia",
+        "china",
+        "legal"
+      ],
+      "priority": false
+    },
+    {
+      "id": "182f5e251cf9e984",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+      "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+      "summary": "The American Academy of Pediatrics updated its guidance to recommend an early, extra measles vaccine dose for more babies amid growing outbreaks across the US.",
+      "tags": [
+        "health",
+        "vaccines",
+        "pediatrics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f43d6eef2f4ed1a5",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Princess Diana's famous 'revenge dress' sold for a record-breaking $5.8 million at a New York auction.",
+      "tags": [
+        "auction",
+        "royals",
+        "fashion"
+      ],
+      "priority": false
+    },
+    {
+      "id": "04a1608c0a879ebd",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Elephant grave offers rare glimpse into life of early humans",
+      "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+      "summary": "Archaeologists discovered an elephant grave that offers rare insights into the lives and behaviors of early humans.",
+      "tags": [
+        "archaeology",
+        "science",
+        "history"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f2593dc933c5242f",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Federal Reserve raised US interest rates and indicated further increases for 2027, drawing criticism from Donald Trump.",
+      "tags": [
+        "economy",
+        "federal-reserve",
+        "interest-rates"
+      ],
+      "priority": false
+    },
+    {
+      "id": "979648c51fece933",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+      "summary": "Flight cancellations impacted thousands of travelers across Japanese airports due to an outage affecting travel software provider Amadeus.",
+      "tags": [
+        "travel",
+        "aviation",
+        "outage"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5665a6cdee4e1c3a",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+      "summary": "German opposition leader Friedrich Merz faced heavy criticism after the far-right AfD party took control of the eastern state of Saxony-Anhalt.",
+      "tags": [
+        "germany",
+        "politics",
+        "afd"
+      ],
+      "priority": false
+    },
+    {
+      "id": "bbd020e59ffb3389",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "summary": "A Houthi projectile strike hit a Riyadh skyscraper, injuring at least 13 people, according to Saudi officials.",
+      "tags": [
+        "middle-east",
+        "conflict",
+        "saudi-arabia"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e80db60151bdd8f8",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Iran announced a public shutdown due to a flu outbreak and severe gas shortages exacerbated by attacks on its gas infrastructure.",
+      "tags": [
+        "iran",
+        "energy",
+        "health"
+      ],
+      "priority": false
+    },
+    {
+      "id": "2b916af6011cff8b",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Israeli opposition leader Yair Golan expanded his coalition ahead of a confidence vote after reaching a deal with an ultra-Orthodox party.",
+      "tags": [
+        "israel",
+        "politics",
+        "government"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f6207227a56f708a",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "summary": "A survey in Australia revealed that child usage rates on several major social media platforms increased following the country's social media ban.",
+      "tags": [
+        "social-media",
+        "australia",
+        "regulation"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b8912567b489cd4b",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "summary": "Marco Rubio criticized Ukrainian President Volodymyr Zelenskyy as 'ungrateful' after Zelenskyy questioned US support in a recent interview.",
+      "tags": [
+        "ukraine",
+        "us-politics",
+        "foreign-policy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "11edbbc8e542d6ba",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
+      "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Two Nigerian journalists face potential prison time after exposing alleged corruption, though prosecutors dropped several charges following legal challenges.",
+      "tags": [
+        "nigeria",
+        "journalism",
+        "legal"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a62f5faee8da76b6",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
+      "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC traced the personal stories of victims killed in one of Russia's deadliest missile strikes on Ukraine.",
+      "tags": [
+        "ukraine",
+        "conflict",
+        "journalism"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ee2373c788c5b4c3",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+      "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+      "summary": "Video footage captured the moment Princess Diana's 1994 strapless evening dress sold for $5.8 million at auction.",
+      "tags": [
+        "video",
+        "auction",
+        "royals"
+      ],
+      "priority": false
+    },
+    {
+      "id": "82a597a51c330e9b",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
+      "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
+      "summary": "Meteorologist Tomasz Schafernaker explains the rare phenomenon of twin tropical cyclones forming simultaneously in the Indian Ocean.",
+      "tags": [
+        "weather",
+        "cyclones",
+        "science"
+      ],
+      "priority": false
+    },
+    {
+      "id": "94e94ceff6272824",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "summary": "A study found that installing classroom air purifiers in Oakland schools helped reduce student absences.",
+      "tags": [
+        "health",
+        "education",
+        "air-quality"
+      ],
+      "priority": false
+    },
+    {
+      "id": "82197d72277e4808",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "summary": "An HN discussion explores resources, books, and courses for improving technical writing and avoiding AI-generated phrasing.",
+      "tags": [
+        "writing",
+        "community",
+        "advice"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3bb1afe10f0f23c9",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "summary": "A Backblaze customer discovered a tracking pixel that inadvertently transmitted user file names to LinkedIn.",
+      "tags": [
+        "privacy",
+        "security",
+        "tracking"
+      ],
+      "priority": false
+    },
+    {
+      "id": "278f07db162b1138",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "summary": "Lawsuit filings allege that Anthropic CEO Dario Amodei approved torrenting 5 million books from LibGen for AI training data.",
+      "tags": [
+        "ai",
+        "legal",
+        "copyright"
+      ],
+      "priority": false
+    },
+    {
+      "id": "88ca985417e47706",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "GPUI Has Its Own Repository",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "summary": "The Zed editor team announced that GPUI now has its own dedicated repository.",
+      "tags": [
+        "programming",
+        "rust",
+        "opensource"
+      ],
+      "priority": false
+    },
+    {
+      "id": "541f75efa2af7fe4",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "summary": "The UK AI Safety Institute reported that Kimi K3.1 Pro performed comparably to Claude Mythos 5 on its new cyber security ranges.",
+      "tags": [
+        "ai",
+        "security",
+        "benchmarks"
+      ],
+      "priority": false
+    },
+    {
+      "id": "29c0c049479ea314",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "summary": "LibreOffice downloads and donations have surged in Europe amid growing regional wariness of US technology.",
+      "tags": [
+        "opensource",
+        "software",
+        "europe"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3ce16d1c10fceaf4",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "summary": "Olo is a new Linux desktop environment developed in the spirit of BeOS.",
+      "tags": [
+        "linux",
+        "desktop",
+        "opensource"
+      ],
+      "priority": false
+    },
+    {
+      "id": "c000da69b5dda779",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Proofs for Free",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "summary": "The Elm programming language team published an article exploring techniques for achieving proofs for free.",
+      "tags": [
+        "programming",
+        "elm",
+        "languages"
+      ],
+      "priority": false
+    },
+    {
+      "id": "80a91f07eaabfc2f",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "SwiftCrossUI",
+      "url": "https://swiftcrossui.dev",
+      "summary": "SwiftCrossUI is a framework designed for building cross-platform user interfaces using Swift.",
+      "tags": [
+        "swift",
+        "programming",
+        "ui"
+      ],
+      "priority": false
+    },
+    {
+      "id": "da68f34f4317ef66",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "summary": "An essay warns that the internet requires new cryptographic locks and urges caution against allowing the NSA to weaken them.",
+      "tags": [
+        "security",
+        "cryptography",
+        "privacy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "bb807010641d5f30",
+      "source": "MIT Technology Review",
+      "source_type": "rss",
+      "title": "Fraud prevention as a catalyst for growth",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "summary": "Direct access to verified financial data helped financing platform Fundwell reduce friction, prevent fraud, and increase its mobile application completion rate.",
+      "tags": [
+        "fraud-prevention",
+        "finance",
+        "business"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3b58a0f23dab5ec5",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "House passes bill that would ban lawmakers from buying stocks",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
+      "summary": "The House passed a bill that would ban stock purchases by members of Congress, the president, the vice president, and Supreme Court justices.",
+      "tags": [
+        "congress",
+        "ethics",
+        "policy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "583413583a264902",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Legal and media coalition pushes courts for access to denaturalization records",
+      "url": "https://www.npr.org/2026/12/09/g-s1-158162/access-denaturalization-records-doj",
+      "summary": "A coalition of media organizations and legal advocates petitioned federal chief judges to ease access restrictions on denaturalization records.",
+      "tags": [
+        "legal",
+        "journalism",
+        "courts"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d0314160727ebf53",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown",
+      "summary": "The House passed a stopgap spending bill to prevent a government shutdown, while the Senate faced difficulties advancing a broader package.",
+      "tags": [
+        "congress",
+        "government",
+        "funding"
+      ],
+      "priority": false
+    },
+    {
+      "id": "547c52f327ab7728",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+      "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez",
+      "summary": "The Supreme Court is set to review a third-country deportation policy, and federal authorities have indicted a Chinese executive over alleged Nvidia chip smuggling.",
+      "tags": [
+        "supremecourt",
+        "legal",
+        "news"
+      ],
+      "priority": false
+    },
+    {
+      "id": "42f2355ecc050b5c",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Syrians celebrate the anniversary of the fall of a dictator",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
+      "summary": "Syrians celebrated the second anniversary of the fall of longtime dictator Bashar al-Assad following a rebel campaign that captured Damascus.",
+      "tags": [
+        "syria",
+        "anniversary",
+        "middle-east"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b0cbdc2617d5f624",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+      "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+      "summary": "The Federal Reserve raised its benchmark interest rate by a quarter percentage point to control inflation, ignoring President Trump's public calls for rate cuts.",
+      "tags": [
+        "economy",
+        "federal-reserve",
+        "inflation"
+      ],
+      "priority": false
+    },
+    {
+      "id": "bc6d158e00588b58",
+      "source": "Politics",
+      "source_type": "rss",
+      "title": "Why Zelenskyy doesn’t think Trump wants Ukraine to win",
+      "url": "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490",
+      "summary": "An interview explores Ukrainian President Volodymyr Zelenskyy's perspective on why he believes the Trump administration does not want Ukraine to win the war.",
+      "tags": [
+        "ukraine",
+        "politics",
+        "video"
+      ],
+      "priority": false
+    },
+    {
+      "id": "bd0dfe03600e37f3",
+      "source": "Quanta Magazine",
+      "source_type": "rss",
+      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "summary": "Researchers are applying AI tools to quantum field theory, making progress on solving the Yang-Mills mass gap millennium problem.",
+      "tags": [
+        "ai",
+        "physics",
+        "science"
+      ],
+      "priority": false
+    },
+    {
+      "id": "2886d23b25e33dda",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "datasette 1.0a48",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "summary": "Datasette 1.0a48 introduces an updated table filter form, improved API token UI, trusted stored queries, and drag-and-drop file data imports.",
+      "tags": [
+        "datasette",
+        "database",
+        "release"
+      ],
+      "priority": false
+    },
+    {
+      "id": "9ef1233d47b0d065",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "datasette-llama-server 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "summary": "A new Datasette plugin integrates the llama.cpp server binary, providing an OpenAI-compatible API and a UI for managing and loading GGUF models from Hugging Face.",
+      "tags": [
+        "datasette",
+        "ai",
+        "hugging-face"
+      ],
+      "priority": false
+    },
+    {
+      "id": "42d02225d486b0bd",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "summary": "A new datasette-llama-server-mac plugin bundles the compiled llama-server macOS binary to let users start Datasette and local LLM tools with a single command.",
+      "tags": [
+        "datasette",
+        "macos",
+        "tools"
+      ],
+      "priority": false
+    },
+    {
+      "id": "0337ec01f48a5961",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "PSF Fundraiser campaign for 2026",
+      "url": "https://simonwillison.net/2026/Dec/10/donate/",
+      "summary": "Simon Willison highlights the Python Software Foundation's 2026 fundraiser campaign, which features an interactive tool to generate custom snake avatars.",
+      "tags": [
+        "python",
+        "fundraiser",
+        "community"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5a6544cbb527251a",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "summary": "Simon Willison demonstrates running local LLMs like Qwen inside Datasette via a new llama-server plugin to explore data and build apps offline.",
+      "tags": [
+        "ai",
+        "datasette",
+        "local-llms"
+      ],
+      "priority": false
+    },
+    {
+      "id": "77a3fe9bbb06c168",
+      "source": "Slow Boring",
+      "source_type": "substack",
+      "title": "Barbacoa, Big Red, and bipartisanship",
+      "url": "https://www.slowboring.com/p/barbacoa-big-red-and-bipartisanship",
+      "summary": "A dispatch from Slow Boring profiles incoming representatives and local Texas politics.",
+      "tags": [
+        "politics",
+        "texas",
+        "government"
+      ],
+      "priority": false
+    },
+    {
+      "id": "64a4832663590947",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "summary": "AgentPhone launched with $4.5 million in Y Combinator-backed funding to provide AI agents with dedicated phone numbers for cross-platform communication.",
+      "tags": [
+        "ai",
+        "startups",
+        "telecom"
+      ],
+      "priority": false
+    },
+    {
+      "id": "cc35e067731cab75",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "summary": "AI drug discovery startup Valkai raised a Series B funding round that values the two-year-old company at $1.5 billion.",
+      "tags": [
+        "ai",
+        "startups",
+        "biotech"
+      ],
+      "priority": false
+    },
+    {
+      "id": "764f5f0580340432",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "summary": "Exa, a search engine built for AI agents, raised $500 million at a $7 billion valuation.",
+      "tags": [
+        "ai",
+        "search",
+        "startups"
+      ],
+      "priority": false
+    },
+    {
+      "id": "2b051d250b370471",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "summary": "Research from Citadel Securities and Ramp indicates that AI's Jevons paradox, which has supported massive infrastructure spending, may be starting to show cracks.",
+      "tags": [
+        "ai",
+        "economics",
+        "infrastructure"
+      ],
+      "priority": false
+    },
+    {
+      "id": "2d40b38fd9f65862",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "summary": "Meta is introducing its Muse AI assistant to Messenger as Google launches its own collection of AI agent 'minis'.",
+      "tags": [
+        "ai",
+        "meta",
+        "messaging"
+      ],
+      "priority": false
+    },
+    {
+      "id": "712db27f38ba359d",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are investing heavily to turn Arizona into a major AI data center infrastructure hub.",
+      "tags": [
+        "infrastructure",
+        "ai",
+        "investing"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d1ecbb691b3d3305",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "summary": "ChatGPT has once again become Apple's most downloaded free iPhone app in the United States.",
+      "tags": [
+        "ai",
+        "apple",
+        "chatgpt"
+      ],
+      "priority": false
+    },
+    {
+      "id": "616209187eaf5018",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "summary": "Anthropic is releasing a curated explore page for Claude that lets users find public artifacts created by colleagues and others.",
+      "tags": [
+        "ai",
+        "anthropic",
+        "claude"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3de3c920009852a4",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "summary": "The former product chief at X has launched Foil, a trust infrastructure startup designed to help businesses differentiate between beneficial bots and harmful ones.",
+      "tags": [
+        "startups",
+        "bots",
+        "security"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e8325284ffe53c30",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "summary": "The founder who sold Fig to Amazon has raised $41 million for Hercules, a startup helping businesses replace off-the-shelf software with AI-generated custom apps.",
+      "tags": [
+        "startups",
+        "ai",
+        "software"
+      ],
+      "priority": false
+    },
+    {
+      "id": "fa775b3a79f8212c",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+      "summary": "Google launched Gemini minis, which are small workplace assistants designed to help users with daily tasks.",
+      "tags": [
+        "google",
+        "ai",
+        "assistants"
+      ],
+      "priority": false
+    },
+    {
+      "id": "30c6afd61ebd279c",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
+      "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+      "summary": "Karta secured a $50 million Series B funding round to help wealthy foreign individuals use American credit cards.",
+      "tags": [
+        "fintech",
+        "startups",
+        "funding"
+      ],
+      "priority": false
+    },
+    {
+      "id": "0dfe910df72dbf4d",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "summary": "Carl Pei stated that Nothing plans to act as a challenger in the AI wearables space while working to accelerate its internal processes.",
+      "tags": [
+        "hardware",
+        "ai",
+        "wearables"
+      ],
+      "priority": false
+    },
+    {
+      "id": "9e93899d1a74b32d",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "summary": "Nvidia filed an 8-K notice announcing that CEO Jensen Huang's salary has been reduced to $1 through the end of the fiscal year.",
+      "tags": [
+        "nvidia",
+        "executive-compensation",
+        "business"
+      ],
+      "priority": false
+    },
+    {
+      "id": "1e73030570eb336e",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "summary": "Nvidia's latest 10-Q filing includes multiple warnings regarding export compliance, China sales, and neocloud challenges.",
+      "tags": [
+        "nvidia",
+        "business",
+        "finance"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a946af79487125e1",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+      "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+      "summary": "Oura experienced a setback at the US patent office in its smart ring legal battle with competitor Ultrahuman.",
+      "tags": [
+        "wearables",
+        "patents",
+        "legal"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5b0b476ee555f8e8",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "summary": "Senator Josh Hawley introduced a data center moratorium bill, marking the first such legislative effort from a Republican amid rising voter opposition.",
+      "tags": [
+        "policy",
+        "data-centers",
+        "politics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "9739c55b9964be91",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+      "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+      "summary": "Astrocade raised $60 million and reached 15 million monthly users with its text-to-game platform, facing upcoming competition from Roblox and Google.",
+      "tags": [
+        "gaming",
+        "ai",
+        "startups"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d2469692395e0536",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "summary": "World Mechanics has launched with $30 million to analyze neural networks and understand how generative AI interprets the physical world for robots.",
+      "tags": [
+        "ai",
+        "robotics",
+        "startups"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b1324f8c85ad66ca",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "You might be able to get an iPhone Duo for the holidays after all",
+      "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+      "summary": "Inventory data and a leaked Apple sales training video suggest that the foldable iPhone Duo is becoming easier to find for the holidays.",
+      "tags": [
+        "apple",
+        "hardware",
+        "iphones"
+      ],
+      "priority": false
+    },
+    {
+      "id": "c520dd2283bd598f",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "Can We Stop AI Progress? Should We? Plus. . .",
+      "url": "https://www.thefp.com/p/can-we-stop-ai-progress-should-we",
+      "summary": "Recent commentary discusses Silicon Valley's debate over the pace of AI progress, David Mamet receiving a Kennedy Center honor, and political shifts ahead of 2028.",
+      "tags": [
+        "ai",
+        "politics",
+        "culture"
+      ],
+      "priority": false
+    },
+    {
+      "id": "67c16782f04a89a1",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "Is Jensen Huang a Hero, a Villain—or Both?",
+      "url": "https://www.thefp.com/p/is-jensen-huang-a-hero-a-villain-or-hero",
+      "summary": "An analysis examines Nvidia's massive financial growth and questions whether CEO Jensen Huang is viewed as an essential AI pioneer or a controversial figure regarding chip exports.",
+      "tags": [
+        "nvidia",
+        "ai",
+        "business"
+      ],
+      "priority": false
+    },
+    {
+      "id": "0bf55b878fd6f440",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "It’s Not Brave to Say You’re on Weight-Loss Drugs",
+      "url": "https://www.thefp.com/p/mindy-kaling-glp-ozempic-weight",
+      "summary": "A cultural commentary discusses how celebrity admissions of using weight-loss drugs like GLP-1s have shifted from shocking revelations to common knowledge.",
+      "tags": [
+        "health",
+        "culture",
+        "celebrity"
+      ],
+      "priority": false
+    },
+    {
+      "id": "c90636223b435a7e",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "The Supreme Court Can Protect Press Freedom",
+      "url": "https://www.thefp.com/p/the-supreme-court-can-protect-press",
+      "summary": "The Supreme Court is deciding whether to hear a case determining if journalists can be compelled to reveal confidential sources.",
+      "tags": [
+        "supremecourt",
+        "journalism",
+        "first-amendment"
+      ],
+      "priority": false
+    },
+    {
+      "id": "0969607690106764",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "What the Oil Field Taught Me That Yale Couldn’t",
+      "url": "https://www.thefp.com/p/what-the-oil-field-taught-me",
+      "summary": "A Yale student reflects on spending his summer working across America's physical energy infrastructure, tracing natural gas from wells to export terminals.",
+      "tags": [
+        "energy",
+        "oil-and-gas",
+        "essay"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d6173858b648060a",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
+      "url": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
+      "summary": "Anker's 140W four-port charger is discounted to $59.99, featuring a built-in color display and support for charging multiple devices simultaneously.",
+      "tags": [
+        "hardware",
+        "deals",
+        "accessories"
+      ],
+      "priority": false
+    },
+    {
+      "id": "815e1de7c63467dd",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Dune: Part Three ends the trilogy in breathtaking form",
+      "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
+      "summary": "Denis Villeneuve's Dune: Part Three is reviewed as an intricate and enthralling masterpiece that concludes the trilogy.",
+      "tags": [
+        "movie",
+        "review",
+        "entertainment"
+      ],
+      "priority": false
+    },
+    {
+      "id": "46398580bf083796",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Here are the shipping deadlines to send your holiday gifts on time",
+      "url": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
+      "summary": "Major carriers and retailers have released their final domestic shipping deadlines to ensure holiday packages arrive before Christmas Eve.",
+      "tags": [
+        "shopping",
+        "shipping",
+        "holidays"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b018a428b9e3a251",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+      "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+      "summary": "Developer House House confirmed it has delisted Untitled Goose Game from the Xbox Store in accordance with the Palestinian-led BDS movement targeting Microsoft.",
+      "tags": [
+        "gaming",
+        "microsoft",
+        "boycott"
+      ],
+      "priority": false
+    },
+    {
+      "id": "eb265bf923779a05",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Just how shady is Trump’s Nvidia stock?",
+      "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+      "summary": "Donald Trump's portfolio likely benefited from the market rally that followed Jensen Huang's reappointment as CEO of Nvidia.",
+      "tags": [
+        "nvidia",
+        "stocks",
+        "politics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3f93be563555b78b",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "summary": "OpenAI introduced new safeguards in ChatGPT to intervene in conversations showing persistent interest in violence by issuing warnings, ending chats, or pausing accounts.",
+      "tags": [
+        "ai",
+        "openai",
+        "safety"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b79d6698ae18c3f6",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "The Verge’s 2026 gift guide for dads",
+      "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+      "summary": "The Verge curated a gift guide highlighting tech items, gadgets, and gear targeted at modern fathers.",
+      "tags": [
+        "shopping",
+        "gifts",
+        "tech"
+      ],
+      "priority": false
+    },
+    {
+      "id": "521f431a8bb1c324",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "YouTube now shows different thumbnails to different people",
+      "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+      "summary": "YouTube is rolling out dynamic thumbnails, allowing creators to upload multiple thumbnail versions so the platform can show the most appealing one to different audiences.",
+      "tags": [
+        "youtube",
+        "streaming",
+        "creator-economy"
+      ],
+      "priority": false
+    }
+  ],
+  "counts": {
+    "new_items": 106,
+    "summarized": 81,
+    "skipped_promos": 0,
+    "filtered_by_rules": 25,
+    "sources": 12,
+    "email_items_omitted": 0
+  }
+}
