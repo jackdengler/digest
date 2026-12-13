@@ -1,0 +1,640 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T05:27:05+00:00",
+  "hot_topics": [
+    {
+      "topic": "AI Data Centers and Environmental Impact",
+      "synthesis": "Recent reports from outlets like The Verge and NPR highlight growing scrutiny over the environmental footprint of AI data centers. While companies like OpenAI measure energy and water usage down to individual queries, critics and local communities point out that these metrics ignore the massive cumulative toll that data centers take locally. Consequently, there is an increasing push for both better architectural design to make these facilities less of an eyesore and stricter legislative oversight on frontier AI development.",
+      "item_ids": [
+        "5fccd3523be15ac6",
+        "f7a02d27008462d2"
+      ]
+    },
+    {
+      "topic": "Return of Catalan Separatist Leader Carles Puigdemont",
+      "synthesis": "Carles Puigdemont, the former Catalan president who fled to Belgium in 2017 following an unconstitutional independence referendum, has officially returned to Spain. Following his return from years of self-imposed exile, Puigdemont has renewed his calls for Catalan independence.",
+      "item_ids": [
+        "3def58cc6ede4cdd",
+        "3b38464e61a818c0"
+      ]
+    },
+    {
+      "topic": "Nationwide Rallies Honor Slain Chef Jacky Liang",
+      "synthesis": "Communities across the United States held over 100 rallies in at least 84 cities to honor Jacky Liang, a 42-year-old Chinese chef killed in the New York subway. Protesters used the nationwide demonstrations to demand accountability for his death and call for improved public safety.",
+      "item_ids": [
+        "db69f6bbf882911d",
+        "de5d0b3245cf85a8"
+      ]
+    },
+    {
+      "topic": "Datasette AT Protocol Authentication Plugin",
+      "synthesis": "Simon Willison's weblog covered the release of the datasette-auth-atproto plugin, which allows users to sign in to Datasette instances using a Bluesky or AT Protocol identity. The new tool provides a streamlined authentication process without requiring third-party OAuth configuration dashboards.",
+      "item_ids": [
+        "1eb4e225add41b23",
+        "0c434038d2deb512"
+      ]
+    },
+    {
+      "topic": "Massive Explosion at Serbian Explosives Factory",
+      "synthesis": "A catastrophic explosion at an explosives factory in Barič, near Belgrade, resulted in 11 deaths and over 1,700 injuries, prompting three days of national mourning in Serbia. Local officials and international reporters described the blast scene as nearly apocalyptic after more than ten detonations rocked the area.",
+      "item_ids": [
+        "c910b9a932f688fe",
+        "37630aea0628de14",
+        "8c263aa8787778ac",
+        "a75e59f1e40d6432"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "a75e59f1e40d6432",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+      "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss",
+      "summary": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "37630aea0628de14",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+      "summary": "A number of people are dead and hundreds injured, local officials say.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "7f29cc902a2fb34f",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "summary": "Chinese university graduates are facing severe job market struggles as a slowing economy challenges the traditional belief that a degree guarantees prosperity.",
+      "tags": [
+        "china",
+        "economy",
+        "jobs"
+      ],
+      "priority": false
+    },
+    {
+      "id": "42c0da4ec8ab1d6a",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Belgium's Prime Minister Bart De Wever resigned following months of unsuccessful budget negotiations.",
+      "tags": [
+        "belgium",
+        "politics",
+        "europe"
+      ],
+      "priority": false
+    },
+    {
+      "id": "c910b9a932f688fe",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "3def58cc6ede4cdd",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+      "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "db69f6bbf882911d",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "81fc99a47f611040",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Doctors in Gaza successfully delivered a baby from a mother who was killed in an Israeli air strike.",
+      "tags": [
+        "gaza",
+        "conflict",
+        "health"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b3361f1c2849bc9f",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Musician Gotye filed a lawsuit against Doechii over an alleged unlicensed sample of his song in her track Anxiety.",
+      "tags": [
+        "music",
+        "legal",
+        "lawsuit"
+      ],
+      "priority": false
+    },
+    {
+      "id": "73844e2a6b355e7a",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+      "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Director Karan Johar reflects on the 25th anniversary of his hit Bollywood family drama Kabhi Khushi Kabhie Gham.",
+      "tags": [
+        "bollywood",
+        "movies",
+        "interview"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ddca5b313d1b8f74",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "summary": "A data breach involving Ryanair and Jet2 impacted the limited personal data of approximately 575,000 passengers combined.",
+      "tags": [
+        "security",
+        "airlines",
+        "databreach"
+      ],
+      "priority": false
+    },
+    {
+      "id": "8c263aa8787778ac",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+      "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "21204a20be1aae0b",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Ask HN: What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "summary": "A Hacker News discussion invites users to share and discuss their favorite overlooked and highly interesting niche books.",
+      "tags": [
+        "books",
+        "community",
+        "reading"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5e07330fc011eb3a",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Cat Petting Simulator",
+      "url": "https://pet-the-cat.pages.dev/",
+      "summary": "An interactive web page serves as a simple simulator for petting a cat.",
+      "tags": [
+        "web",
+        "fun",
+        "games"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f1a836405d09b3be",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "summary": "OpenAI's mathematical proof concerning the Extended Riemann Hypothesis has successfully passed lean formal verification checks.",
+      "tags": [
+        "math",
+        "ai",
+        "science"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d2c9b9a1f271d4d0",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "summary": "TableTop-Beamer is an open-source project that provides atmospheric projection mapping for tabletop board games.",
+      "tags": [
+        "gaming",
+        "opensource",
+        "hardware"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ee2302786f5549a3",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "summary": "A preprint discussing the abc conjecture was published via GitHub by OpenAI's math team.",
+      "tags": [
+        "math",
+        "research",
+        "ai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3b38464e61a818c0",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+      "summary": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.\n(Image credit: Emilio Morenatti)",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "f7a02d27008462d2",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Data centers are eyesores. Better design could help more than just their looks",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+      "summary": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design must go beyond cosmetics.\n(Image credit: Stephen Voss)",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "ad00631070169138",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "How poetry can help you when you have a beauty emergency",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
+      "summary": "An interview with poet Maggie Smith discusses how poetry can offer comfort during unexpected life emergencies.",
+      "tags": [
+        "poetry",
+        "books",
+        "interview"
+      ],
+      "priority": false
+    },
+    {
+      "id": "00c2455a285eb5d0",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say",
+      "summary": "Police in Milwaukee reported that a shooting at a local mosque was a targeted attack, with the armed suspect killed at the scene.",
+      "tags": [
+        "crime",
+        "news",
+        "wisconsin"
+      ],
+      "priority": false
+    },
+    {
+      "id": "de5d0b3245cf85a8",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+      "summary": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a nationwide outcry surrounding the Chinese immigrant's death.\n(Image credit: Madison Swart)",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "446471c211b657b9",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+      "summary": "Stargazers prepare for the peak of the Geminid meteor shower, which is expected to yield up to 150 meteors per hour under optimal conditions.",
+      "tags": [
+        "astronomy",
+        "space",
+        "science"
+      ],
+      "priority": false
+    },
+    {
+      "id": "93cd1b033719f701",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Perspective: Let the woman have her lobster salad!",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6067192/perspective-let-the-woman-have-her-lobster-salad",
+      "summary": "Social media users reacted to comments made by Nicky Hilton Rothschild regarding a former nanny's expensive restaurant order.",
+      "tags": [
+        "culture",
+        "socialmedia",
+        "news"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e239d2fb5869ba82",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
+      "summary": "Political reporters analyze the factors leading up to Alexandria Ocasio-Cortez's recent Senate bid announcement.",
+      "tags": [
+        "politics",
+        "election",
+        "congress"
+      ],
+      "priority": false
+    },
+    {
+      "id": "af4e25a8ec0c3ffd",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+      "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+      "summary": "An award-winning Indian electric rickshaw startup is gaining popularity among female drivers looking to save on fuel costs.",
+      "tags": [
+        "transportation",
+        "india",
+        "sustainability"
+      ],
+      "priority": false
+    },
+    {
+      "id": "0c434038d2deb512",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "summary": "Release:\ndatasette-auth-atproto 0.1\nA new authentication plugin for Datasette, and the subject of\ntoday's advent video\n. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.\nThe experience feels a lot like OpenAI, even…",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "1eb4e225add41b23",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)\nThis video introduces the brand new\ndatasette-auth-atproto\nplugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasett…",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "afab780793f097c9",
+      "source": "Slow Boring",
+      "source_type": "substack",
+      "title": "Today’s millennials, tomorrow’s boomers",
+      "url": "https://www.slowboring.com/p/todays-millennials-tomorrows-boomers",
+      "summary": "An opinion piece examines generational political shifts by looking at historical figures like Dan Quayle.",
+      "tags": [
+        "politics",
+        "history",
+        "opinion"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b6282b906c73dc00",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "summary": "Brooklyn's Pioneer Works expressed deep regret after hosting a holiday party for Palantir.",
+      "tags": [
+        "tech",
+        "culture",
+        "controversy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "58cbf9a4fcb2d002",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
+      "summary": "An analysis examines how Rivian's outdoorsy brand identity might adapt as the autonomous robotaxi era approaches.",
+      "tags": [
+        "automotive",
+        "ev",
+        "business"
+      ],
+      "priority": false
+    },
+    {
+      "id": "cbf3fdf8cb1edd20",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "summary": "A look at various music and data-tracking copycats that have emerged following the popularity of Spotify Wrapped.",
+      "tags": [
+        "music",
+        "streaming",
+        "trends"
+      ],
+      "priority": false
+    },
+    {
+      "id": "7e344797831b8d0b",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "Former safety employees from OpenAI and Anthropic are lobbying lawmakers for legislation to slow down frontier AI development due to competitive safety pressures.",
+      "tags": [
+        "ai",
+        "regulation",
+        "safety"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a641a20614fc4eb3",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary": "Google has reportedly paused its work with data labeling startup Mercor.",
+      "tags": [
+        "google",
+        "ai",
+        "startups"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f8c11a27c38b3e32",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "OpenAI reportedly missed most of its revenue targets for the month of November.",
+      "tags": [
+        "ai",
+        "business",
+        "openai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "6b81313407e7eb52",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
+      "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
+      "summary": "Skylight Buddy is a new kid-friendly device designed to gamify daily chores and routines for children.",
+      "tags": [
+        "gadgets",
+        "kids",
+        "hardware"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d669568e5f1091a7",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "The best apps for tracking your reading and discovering new books",
+      "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
+      "summary": "A curated list highlights top mobile applications for tracking reading habits and discovering new books.",
+      "tags": [
+        "books",
+        "apps",
+        "reading"
+      ],
+      "priority": false
+    },
+    {
+      "id": "828cd8feb590bdb1",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "I Keep Learning Life’s Big Lessons, Then Forgetting Them. Plus…",
+      "url": "https://www.thefp.com/p/i-keep-learning-lifes-big-lessons",
+      "summary": "A weekend essay collection explores the value of meaningful stories over superficial content, alongside holiday reading and tradition recommendations.",
+      "tags": [
+        "culture",
+        "books",
+        "lifestyle"
+      ],
+      "priority": false
+    },
+    {
+      "id": "4bcd6cd19d4a7616",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "summary": "Recent AI-generated fan films mimicking low-budget internet videos lack the heart and homespun ingenuity of their human-made predecessors.",
+      "tags": [
+        "ai",
+        "film",
+        "culture"
+      ],
+      "priority": false
+    },
+    {
+      "id": "afd5226e9c39099a",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Boys Noize on his tech obsessions and investing in yourself",
+      "url": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+      "summary": "An interview with Alex Ridha, known as Boys Noize, explores his recent touring and tech obsessions.",
+      "tags": [
+        "music",
+        "interview",
+        "technology"
+      ],
+      "priority": false
+    },
+    {
+      "id": "372415c83549d05e",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "summary": "A roundup of Nintendo Switch 2 screen protectors evaluates options like amFilm and JSAUX, favoring glossy glass over matte finishes for optimal screen vividness.",
+      "tags": [
+        "gaming",
+        "hardware",
+        "accessories"
+      ],
+      "priority": false
+    },
+    {
+      "id": "bc6b78a1d626a28e",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Ledger tells Taproot users to move funds",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "summary": "Crypto wallet maker Ledger advised users who utilize Bitcoin Taproot addresses and older app versions to move their funds following the discovery of a vulnerability.",
+      "tags": [
+        "crypto",
+        "security",
+        "bitcoin"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5fccd3523be15ac6",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.\nIn a new\ntechnical report\nand\nblog post\npublished this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours o…",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "41e991652f93f1fa",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+      "url": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+      "summary": "Teenage Engineering's KO-Amp 35 is reviewed as a versatile, battery-powered amplifier designed for guitars, bass, synths, and vocals rather than traditional guitar-only use.",
+      "tags": [
+        "audio",
+        "hardware",
+        "review"
+      ],
+      "priority": false
+    },
+    {
+      "id": "7477f58053f986ea",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Time to get back into Fortnite",
+      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+      "summary": "A weekly tech and culture guide highlights various games, software tweaks, and internet media.",
+      "tags": [
+        "culture",
+        "tech",
+        "gaming"
+      ],
+      "priority": false
+    }
+  ],
+  "counts": {
+    "new_items": 55,
+    "summarized": 45,
+    "skipped_promos": 0,
+    "filtered_by_rules": 10,
+    "sources": 8,
+    "email_items_omitted": 0
+  }
+}
