@@ -1,0 +1,687 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T04:44:00+00:00",
+  "hot_topics": [
+    {
+      "topic": "New Israeli Government under Gadi Eisenkot",
+      "synthesis": "Gadi Eisenkot has been sworn in as the prime minister of Israel, unseating former prime minister Benjamin Netanyahu after nearly two decades in power. In his Knesset speech, Eisenkot pledged to repair Israel's standing globally, protect the rights of Arab citizens, and investigate the failures of October 7. Meanwhile, his transition into power has been met with both cautious optimism and intense political friction from Netanyahu loyalists.",
+      "item_ids": [
+        "da99a5d80cae9892",
+        "74c7278c203a72af"
+      ]
+    },
+    {
+      "topic": "Anniversary of the Bondi Shooting",
+      "synthesis": "Australia is reflecting on a divided nation and seeking hope one year after the tragic mass shooting in Bondi, which stands as the country's worst in nearly three decades.",
+      "item_ids": [
+        "1d615aa3e2747aef",
+        "ecd38f6e69fef366"
+      ]
+    },
+    {
+      "topic": "Deadly Industrial Blast in Serbia",
+      "synthesis": "The death toll from an explosion in Barič, Serbia, has risen to 14, with thousands still displaced as the cause of the disaster remains under official investigation.",
+      "item_ids": [
+        "151fa98412de0f88",
+        "5f89628023eff8c9"
+      ]
+    },
+    {
+      "topic": "Passing of Actor Lee Majors",
+      "synthesis": "Beloved television icon Lee Majors, famous for his starring roles in 'The Six Million Dollar Man' and 'The Fall Guy,' has passed away at the age of 87.",
+      "item_ids": [
+        "5a9a77dbfdaece63",
+        "93c4e63482ec45b8"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "bd6897daeadd7294",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Trump administration's third-country deportation program has resulted in Cuban migrants being sent to countries where they have no prior ties.",
+      "tags": [
+        "immigration",
+        "politics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "1d615aa3e2747aef",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+      "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+      "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "6182fd87b030e749",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Burnham will call out Putin if he joins G20 via video",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "summary": "The prime minister announced plans to confront Vladimir Putin and demand an immediate ceasefire in Ukraine if the Russian president attends the G20 via video link.",
+      "tags": [
+        "politics",
+        "ukraine"
+      ],
+      "priority": false
+    },
+    {
+      "id": "05facfd24eecbfb9",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Canada and India have successfully concluded negotiations on a bilateral trade deal to cut or eliminate most tariffs.",
+      "tags": [
+        "trade",
+        "economy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ce5941ac2b782784",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+      "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Former Canadian Prime Minister Paul Martin has passed away at the age of 88.",
+      "tags": [
+        "obituary",
+        "canada"
+      ],
+      "priority": false
+    },
+    {
+      "id": "da5fc02fdaa2ec73",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Rallies were held across dozens of US cities to honor Liang Jie Cai, a chef killed in a New York City subway attack.",
+      "tags": [
+        "crime",
+        "protests"
+      ],
+      "priority": false
+    },
+    {
+      "id": "4c8ec498987f8a1b",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Journey drummer Deen Castronovo dies aged 62",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "878b658cca6f41d0",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Republicans secured the final two seats of the midterms following runoff elections in Louisiana.",
+      "tags": [
+        "politics",
+        "elections"
+      ],
+      "priority": false
+    },
+    {
+      "id": "151fa98412de0f88",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "6a4fe147a3f82b5b",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Should India's bank customers be worried about their money?",
+      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "summary": "Rising global cyberattacks are heightening customer anxiety over banking security in India despite strengthening lender safeguards.",
+      "tags": [
+        "banking",
+        "security"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5f89628023eff8c9",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "5a9a77dbfdaece63",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "TV actor Lee Majors dies aged 87",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+      "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "ecd38f6e69fef366",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Watch: Bondi surf lifesavers reflect on first anniversary of shooting",
+      "url": "https://www.bbc.co.uk/news/videos/cmq5vx3195lyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Surf lifesavers in Bondi reflected on the tragic mass shooting on its first anniversary.",
+      "tags": [
+        "australia",
+        "memorial"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5b30709d50ed2e49",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "summary": "AI models are currently generating an amount of text equivalent to the entire public internet every 15 days.",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "priority": false
+    },
+    {
+      "id": "1368d43908ce4e71",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "summary": "A timing leak vulnerability in Dropbear SSH allows attackers to extract ECDSA private keys.",
+      "tags": [
+        "security",
+        "vulnerability"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e4ac625f8fad86bc",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "summary": "A new specification introduces deterministic BitTorrent infohashes specifically designed for open-weight AI models.",
+      "tags": [
+        "ai",
+        "bittorrent"
+      ],
+      "priority": false
+    },
+    {
+      "id": "0f3003418acee60d",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Disappearing White Christmas",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "summary": "Blog commentary highlights the steady decline of traditional white Christmases amid changing climate patterns.",
+      "tags": [
+        "climate",
+        "weather"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3b11212198be41d9",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "summary": "Engineered fabric developed by researchers can cool human skin by up to 12 degrees Celsius in extreme heat conditions.",
+      "tags": [
+        "science",
+        "materials"
+      ],
+      "priority": false
+    },
+    {
+      "id": "56fc74b4012bd3af",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "First steps on a new server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "summary": "A technical guide outlines the essential first security and configuration steps when setting up a new server.",
+      "tags": [
+        "servers",
+        "sysadmin"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b0237e75d1bb0c89",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "summary": "Google Fi has expanded its network coverage by adding Verizon as a second 5G network partner.",
+      "tags": [
+        "telecom",
+        "google"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b1618be3a8c99316",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "summary": "A developer successfully transformed their hometown into a 144-square-kilometer 3D video game using an old Echo Dot.",
+      "tags": [
+        "gaming",
+        "diy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "267318b95d441dd1",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "summary": "A developer is leaving Canonical to focus on supporting open-source software projects in Namibia.",
+      "tags": [
+        "open-source",
+        "linux"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e25cf57887b28fd6",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "summary": "A new release of Linux brings support for M4 Macs with Vulkan 1.4 alongside upcoming M5 hardware launches.",
+      "tags": [
+        "linux",
+        "hardware"
+      ],
+      "priority": false
+    },
+    {
+      "id": "96bb7df2f4b2ec0f",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Rust Needs to Decentralize",
+      "url": "https://jyn.dev/rust-needs-to-decentralize/",
+      "summary": "A community analysis argues that the Rust programming language needs to decentralize its governance structure.",
+      "tags": [
+        "rust",
+        "programming"
+      ],
+      "priority": false
+    },
+    {
+      "id": "dd76686e889bb7be",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "summary": "A report indicates that young viewers are rapidly losing interest in content generated entirely by artificial intelligence.",
+      "tags": [
+        "ai",
+        "media"
+      ],
+      "priority": false
+    },
+    {
+      "id": "671bd138ea6a17ef",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+      "summary": "A 116-year-old Pennsylvania woman named Naomi Whitehead has been officially recognized as the world's oldest person.",
+      "tags": [
+        "news",
+        "milestone"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b02d005fa873fe84",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
+      "url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+      "summary": "An Indian nun who accused a bishop of rape has launched a clothing brand named 'Stand By Me' after being shunned by her order.",
+      "tags": [
+        "society",
+        "india"
+      ],
+      "priority": false
+    },
+    {
+      "id": "7b3e7bbd38f3cae9",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+      "summary": "An escaped tiger that killed two people was successfully captured after spending eight days on the lam in an Indian forest.",
+      "tags": [
+        "animals",
+        "india"
+      ],
+      "priority": false
+    },
+    {
+      "id": "781df767de006d50",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "He went to buy a couch; that's when he found out he could be sent back to prison",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
+      "summary": "A Supreme Court ruling limiting compassionate release leaves several individuals facing potential returns to prison unless granted executive clemency.",
+      "tags": [
+        "law",
+        "supreme-court"
+      ],
+      "priority": false
+    },
+    {
+      "id": "76b8e67f366eb640",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+      "summary": "A federal judge issued a preliminary injunction blocking the Trump administration's proposed renovation of Washington's East Potomac Park golf course.",
+      "tags": [
+        "politics",
+        "law"
+      ],
+      "priority": false
+    },
+    {
+      "id": "93c4e63482ec45b8",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Lee Majors, who starred in 'The Fall Guy' and 'The Six Million Dollar Man,' has died",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
+      "summary": "In\nThe Six Million Dollar Man\n, Majors played Steve Austin, an astronaut who receives bionic implants that give him superhuman strength. At first, he wasn't sure he wanted the role.\n(Image credit: Silver Screen Collection/Getty Images)",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "a3652d5bbde8b3d3",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "New law bans Japanese princess from becoming empress, prompting protests",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+      "summary": "A new law in Japan prevents princesses from becoming empress, sparking protests among admirers of Princess Aiko.",
+      "tags": [
+        "japan",
+        "royalty"
+      ],
+      "priority": false
+    },
+    {
+      "id": "55dc14fcecf7f192",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "New York Archbishop named among Pope Leo's first new cardinals",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
+      "summary": "Pope Leo XIV named New York Archbishop Ronald Hicks among seven new cardinals to be elevated in February.",
+      "tags": [
+        "vatican",
+        "religion"
+      ],
+      "priority": false
+    },
+    {
+      "id": "da99a5d80cae9892",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Protest against Israel's new government leads to arrests",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+      "summary": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure.\n(Image credit: Mahmoud Illean)",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "9030c2d38df729d8",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
+      "summary": "An Afghan Paralympian who fled his home country in 2021 is now actively helping new refugees resettle in the United States.",
+      "tags": [
+        "refugees",
+        "profile"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b5ef5cfce23d215c",
+      "source": "Politics",
+      "source_type": "rss",
+      "title": "DNC picks Philadelphia for 2028 convention",
+      "url": "https://www.politico.com/news/2026/12/13/democratic-2028-convention-philadelphia-dnc-01209114",
+      "summary": "The Democratic National Committee has selected Philadelphia to host its 2028 presidential nominating convention.",
+      "tags": [
+        "politics",
+        "democrats"
+      ],
+      "priority": false
+    },
+    {
+      "id": "4e67a0e15e57fbeb",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "summary": "OpenAI's new GPT-6.3 Astra model demonstrated impressive multi-modal capabilities by writing its own C++ animation engine to produce a viral AI-slop video.",
+      "tags": [
+        "ai",
+        "openai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "47155234350ad1f2",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "summary": "Simon Willison updated his shot-scraper CLI tool with a video command designed to help coding agents generate demonstration videos.",
+      "tags": [
+        "coding",
+        "ai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5cc266140ee7493b",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "summary": "A survey of nearly 490,000 Claude and Claude Code users revealed that AI safety is their single biggest request from Anthropic.",
+      "tags": [
+        "ai",
+        "safety"
+      ],
+      "priority": false
+    },
+    {
+      "id": "4d9780e9f63b3cbf",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "summary": "Apple is reportedly preparing to launch smart glasses and a multitude of new iPhone models in 2027.",
+      "tags": [
+        "apple",
+        "hardware"
+      ],
+      "priority": false
+    },
+    {
+      "id": "316befc507409e00",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "summary": "Researchers discovered that engaging with video games like Tetris can help hinder the execution of AI-driven cyberattacks.",
+      "tags": [
+        "cybersecurity",
+        "gaming"
+      ],
+      "priority": false
+    },
+    {
+      "id": "55cb491d03ede9e2",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
+      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
+      "summary": "Rivian's strategic pivot toward vehicle autonomy and AI integration is beginning to show positive financial and operational results.",
+      "tags": [
+        "automotive",
+        "ai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "2132a5057a232495",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "The best apps to make new friends right now",
+      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "summary": "A roundup highlights popular friendship-making apps ranging from discovery platforms like BFF to event-focused services like Timeleft.",
+      "tags": [
+        "apps",
+        "social"
+      ],
+      "priority": false
+    },
+    {
+      "id": "1d5885e615f4aba0",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+      "summary": "A small Washington DC group played a key role in uncovering a major chip-smuggling operation known as Megaspeed.",
+      "tags": [
+        "security",
+        "tech"
+      ],
+      "priority": false
+    },
+    {
+      "id": "88f55740927f7d34",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "summary": "Viral AI-generated Viking videos circulating online frequently echo imagery and themes associated with far-right political movements.",
+      "tags": [
+        "ai",
+        "culture"
+      ],
+      "priority": false
+    },
+    {
+      "id": "60806269637253aa",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "How the American Bar Association Lost Its Way",
+      "url": "https://www.thefp.com/p/how-the-american-bar-association-lawyer-law-trump",
+      "summary": "The Department of Education stripped the American Bar Association of its federal power to accredit law schools amid debates over ideological capture.",
+      "tags": [
+        "law",
+        "education"
+      ],
+      "priority": false
+    },
+    {
+      "id": "14142a7d0a2406f3",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "I Took a Vacation to the Strait of Hormuz",
+      "url": "https://www.thefp.com/p/took-a-vacation-to-the-strait-of-hormuz-iran-war",
+      "summary": "A traveler reflects on visiting Sha'am, a beach town in the United Arab Emirates located across the Strait of Hormuz from Iran.",
+      "tags": [
+        "travel",
+        "middle-east"
+      ],
+      "priority": false
+    },
+    {
+      "id": "74c7278c203a72af",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "Simon Sebag Montefiore: Gadi Eisenkot Can Save Israel",
+      "url": "https://www.thefp.com/p/simon-sebag-montefiore-gadi-eisenkot-israel-prime-minister",
+      "summary": "Last week, Gadi Eisenkot ascended to the premiership of the state of Israel, unseating former prime minister Benjamin Netanyahu after almost 20 years—albeit nonconsecutive—in power. Only fools or madmen make firm predictions about this region. But in this bleak moment of war and…",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "8b5967d8b781790a",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Boox’s Picco takes the tiny e-reader crown",
+      "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+      "summary": "Boox's new Picco is a premium 3.97-inch E Ink reader that trades Android for simplified software and now features native EPUB support.",
+      "tags": [
+        "hardware",
+        "gadgets"
+      ],
+      "priority": false
+    },
+    {
+      "id": "7349aeb4b025cb90",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Justice made more music for GTA VI than the rest of their albums combined",
+      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+      "summary": "French electronic duo Justice composed a massive modular score for Grand Theft Auto VI, recording more music for the game than across the rest of their 25-year career.",
+      "tags": [
+        "gaming",
+        "music"
+      ],
+      "priority": false
+    },
+    {
+      "id": "be36cd8c80720c18",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Why I’m returning the hottest cameras of the year",
+      "url": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+      "summary": "A tech reviewer tests out the new DJI Osmo Pocket 4P and Insta360 Luna Ultra at a children's ballet recital.",
+      "tags": [
+        "cameras",
+        "tech"
+      ],
+      "priority": false
+    }
+  ],
+  "counts": {
+    "new_items": 66,
+    "summarized": 51,
+    "skipped_promos": 4,
+    "filtered_by_rules": 11,
+    "sources": 8,
+    "email_items_omitted": 0
+  }
+}
