@@ -1,0 +1,1165 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T18:46:34+00:00",
+  "hot_topics": [
+    {
+      "topic": "TikTok fined heavily by the EU over addictive design",
+      "synthesis": "Regulators in the European Union have hit TikTok with a massive fine of approximately $1.6 to $1.9 billion under online protection laws. The European Commission stated that features like infinite scroll, autoplay, and personalized feeds lead to excessive and compulsive use, posing severe well-being risks. Consequently, the platform has been ordered to change its design and disable these addictive features.",
+      "item_ids": [
+        "541bc2917feb03d9",
+        "1adcc9e8ceab27fb",
+        "10d8773d528b991f"
+      ]
+    },
+    {
+      "topic": "Spotify introduces local files streaming update",
+      "synthesis": "Spotify is rolling out a new update for both free and Premium users that allows them to upload audio files from their devices to the cloud. Users can then stream their personal music and podcasts across multiple devices, including smart home speakers and TVs. Additionally, the uploaded files can be shared with up to ten other people on the app.",
+      "item_ids": [
+        "d182b6c4a953c342",
+        "4943dac2d7fff8b6"
+      ]
+    },
+    {
+      "topic": "Commerce Secretary Howard Lutnick testifies on Nvidia chip smuggling",
+      "synthesis": "Commerce Secretary Howard Lutnick faced intense questioning from the Senate Banking Committee regarding the Nvidia scandal and delays in blacklisting Megaspeed despite warnings from multiple agencies. Lawmakers scrutinized his approach and actions concerning export controls and tech giant oversight.",
+      "item_ids": [
+        "8308dd2d06ba369c",
+        "8ffdae5c94140b22"
+      ]
+    },
+    {
+      "topic": "Canada passes controversial Bill C-22 privacy legislation",
+      "synthesis": "The passage of Canada's Bill C-22 has drawn widespread condemnation and been labeled a generational mistake. Critics and civil liberties groups warn that the legislation grants the government sweeping powers to mandate surveillance tools in digital services without judicial authorization, prompting companies like VPN provider Windscribe to pull out of the country.",
+      "item_ids": [
+        "ddddb9ff2f4a13bc",
+        "099968e56a4f4528",
+        "d231e2d2b40dc9d5"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "81223c4d9d0ae500",
+      "source": "Aeon | a world of ideas",
+      "source_type": "rss",
+      "title": "The search for dark matter",
+      "url": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter",
+      "summary": "A video feature explores five leading scientific theories regarding the nature of dark matter and its role in holding galaxies together.",
+      "tags": [
+        "science",
+        "physics",
+        "astronomy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "70b987a7fe5e4a57",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+      "summary": "Fontana Police in California arrested two suspects and recovered a stolen tractor-trailer carrying Nvidia chips valued at approximately $200 million.",
+      "tags": [
+        "crime",
+        "hardware"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a75a51daeebbcbdc",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Caution: That typeface could be hazardous to your driving",
+      "url": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/",
+      "summary": "A white paper from The Readability Consortium and Monotype highlights how different typefaces on vehicle infotainment screens can impact driver focus and safety at high speeds.",
+      "tags": [
+        "automotive",
+        "typography",
+        "safety"
+      ],
+      "priority": false
+    },
+    {
+      "id": "04c4043efbfe722a",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Gazelle's Ultimate C380+: A eurobike meets Class 3",
+      "url": "https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/",
+      "summary": "Dutch manufacturer Gazelle introduced a Class 3 e-bike powered by a Bosch mid-motor, bringing higher commuter speeds typically limited in Europe due to licensing regulations.",
+      "tags": [
+        "ebikes",
+        "transportation"
+      ],
+      "priority": false
+    },
+    {
+      "id": "0d84bf1b616bf834",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "summary": "Google agreed to a $1 billion FTC settlement over allegations it improperly collected children's data and rolled out Gemini to users under 13 without providing a way to disable AI features in schools.",
+      "tags": [
+        "google",
+        "ai",
+        "legal"
+      ],
+      "priority": false
+    },
+    {
+      "id": "c276a1821e9bae68",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+      "url": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+      "summary": "Microsoft is testing a new Rust-based version of its Xbox PC app that claims up to a 60 percent improvement in initial load times and a 70 percent reduction in memory consumption.",
+      "tags": [
+        "microsoft",
+        "gaming",
+        "software"
+      ],
+      "priority": false
+    },
+    {
+      "id": "aed3f2687de3c5b9",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+      "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+      "summary": "Reviews site RTINGS uncovered references to its benchmarks in TV firmware, raising questions about whether manufacturers optimize performance specifically for testing rather than real-world use.",
+      "tags": [
+        "hardware",
+        "tvs",
+        "benchmarks"
+      ],
+      "priority": false
+    },
+    {
+      "id": "15899c3331207ffe",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "summary": "Open-weights AI models gained significant traction in 2026 as companies sought alternatives to expensive proprietary models due to high token costs.",
+      "tags": [
+        "ai",
+        "open-source"
+      ],
+      "priority": false
+    },
+    {
+      "id": "45c1b4b61271fd6e",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "summary": "A Russian operation used AI-generated images and social media platforms like Facebook and Instagram to recruit foreign nationals from low-income countries to fight in Ukraine.",
+      "tags": [
+        "ai",
+        "security",
+        "russia"
+      ],
+      "priority": false
+    },
+    {
+      "id": "da7bfabcde48f988",
+      "source": "Astral Codex Ten",
+      "source_type": "substack",
+      "title": "Supplements I’ve Stuck With",
+      "url": "https://www.astralcodexten.com/p/supplements-ive-stuck-with",
+      "summary": "A personal review outlines a curated list of dietary supplements that have maintained a consistent routine.",
+      "tags": [
+        "health",
+        "supplements",
+        "lifestyle"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ee84fb94965b343e",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+      "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Millions of monarch butterflies completed their migration from Canada to arrive in Mexico for the winter season.",
+      "tags": [
+        "nature",
+        "migration",
+        "environment"
+      ],
+      "priority": false
+    },
+    {
+      "id": "857d9464cced9b3c",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Trump faces renewed political backlash from Republicans following his veto of the Epstein transparency legislation.",
+      "tags": [
+        "politics",
+        "usa"
+      ],
+      "priority": false
+    },
+    {
+      "id": "dd0377192842cf0b",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+      "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss",
+      "summary": "CCTV footage played in a New York court captured the moments leading up to the fatal attack on Liang Jie Cai.",
+      "tags": [
+        "crime",
+        "new-york"
+      ],
+      "priority": false
+    },
+    {
+      "id": "320799a6e3a1e2af",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+      "summary": "A five-year follow-up on a student in India highlights the ongoing educational setbacks and literacy challenges stemming from pandemic-era disruptions.",
+      "tags": [
+        "education",
+        "india",
+        "covid"
+      ],
+      "priority": false
+    },
+    {
+      "id": "927e6928561e6c1f",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Former reality TV star Sam Wood pleaded guilty in Australia to two domestic violence charges involving the strangulation of his wife.",
+      "tags": [
+        "crime",
+        "australia"
+      ],
+      "priority": false
+    },
+    {
+      "id": "1916be76ddc6d01c",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Former fighter pilot extradited from Australia to face charges in US",
+      "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+      "summary": "An Australian former fighter pilot was extradited to the US to face charges of violating arms-control laws by training Chinese military pilots.",
+      "tags": [
+        "law",
+        "military",
+        "extradition"
+      ],
+      "priority": false
+    },
+    {
+      "id": "dec0fc8a11c3265c",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+      "summary": "India and the European Union signed a major trade agreement to open markets and reshape economic ties amid global tariff adjustments.",
+      "tags": [
+        "india",
+        "eu",
+        "trade"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b710d2b02995bf05",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "summary": "Palestinian officials and Israeli peace groups criticized Israel's new defense minister over plans to advance the construction of 3,000 settler homes.",
+      "tags": [
+        "middle-east",
+        "politics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "fe0df68e19e16dda",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+      "summary": "New Zealand Mayor Wayne Brown agreed to undergo conflict resolution training after making expletive-laden threats against a journalist.",
+      "tags": [
+        "new-zealand",
+        "politics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3fdb53e322334934",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nigeria suffered nationwide blackouts following two power grid collapses within two days.",
+      "tags": [
+        "nigeria",
+        "infrastructure",
+        "energy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43a95aecdaffc970",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+      "summary": "A report on a fatal Florida jet crash revealed that pilots were warned about bad weather and that the Learjet was descending rapidly before impact.",
+      "tags": [
+        "aviation",
+        "accident"
+      ],
+      "priority": false
+    },
+    {
+      "id": "2d8dd7c2363e00d0",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Seven people are missing after an oil tanker off the coast of Djibouti caught fire following an apparent attack.",
+      "tags": [
+        "shipping",
+        "security",
+        "international"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f665d20828c9edd7",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Sicily to offer €500 a month to stop young people leaving",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Sicily introduced a financial incentive offering €500 a month to young people in an effort to stem emigration from the region.",
+      "tags": [
+        "italy",
+        "economy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "619615af2f42f6d8",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+      "summary": "A Swedish preschool teacher was fined after taping children's mouths and placing sticky notes on their foreheads.",
+      "tags": [
+        "sweden",
+        "news"
+      ],
+      "priority": false
+    },
+    {
+      "id": "1adcc9e8ceab27fb",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "c1d4674192394fde",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukrainian President Volodymyr Zelensky rejected Donald Trump's assertion that Ukraine does not want a peace deal, accusing him of taking Russia's side.",
+      "tags": [
+        "ukraine",
+        "politics",
+        "international"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e51857ff237d4d16",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Two catchy songs, one familiar tune and a $10m dispute",
+      "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+      "summary": "Musicians Gotye and Doechii are facing a $10 million legal dispute over the use of a familiar melody.",
+      "tags": [
+        "music",
+        "legal",
+        "lawsuit"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a2fb1a620a2ab2b4",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+      "summary": "Police report that vulnerable individuals, including children, have been groomed by Russian operatives to poison Ukrainian soldiers.",
+      "tags": [
+        "ukraine",
+        "russia",
+        "conflict"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e9b49daafc6441c7",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Trump issued a last-minute veto of the Epstein transparency bill shortly before it was set to become law.",
+      "tags": [
+        "politics",
+        "usa"
+      ],
+      "priority": false
+    },
+    {
+      "id": "01e5c8255f4df0b1",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Young Africans hired to play video games for Chinese players",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Reports indicate that young African gamers have been hired by Chinese players to handle repetitive tasks in the video game Delta Force.",
+      "tags": [
+        "gaming",
+        "labor",
+        "china"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ddddb9ff2f4a13bc",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "summary": "Article URL:\nhttps://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake\nComments URL:\nhttps://news.ycombinator.com/item?id=50936183\nPoints: 804\n# Comments: 190",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "6fb14ec92d37b3e4",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "summary": "Anthropic published a new page detailing various conjectures related to Claude.",
+      "tags": [
+        "ai",
+        "anthropic"
+      ],
+      "priority": false
+    },
+    {
+      "id": "feb81e9015674e51",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "summary": "A development team reported that Google suspended their entire Google Cloud Platform project due to a suspected Gemini terms of service violation.",
+      "tags": [
+        "google",
+        "cloud",
+        "ai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "167c9534e849560e",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "summary": "A new vulnerability dubbed DirtyWrap disclosed a Linux privilege escalation affecting all kernels starting from version 4.20.",
+      "tags": [
+        "linux",
+        "security",
+        "vulnerability"
+      ],
+      "priority": false
+    },
+    {
+      "id": "2aa7637766648281",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Mistral 5 Flash and Nano",
+      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "summary": "Mistral released new Flash and Nano models featuring a 1-million token context window.",
+      "tags": [
+        "ai",
+        "mistral",
+        "models"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f2d2db7948effedb",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "summary": "OpenCode rewrote its application in native Rust, achieving significantly faster performance and reduced RAM usage.",
+      "tags": [
+        "software",
+        "rust",
+        "performance"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3d77eb774ec5a8e5",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "summary": "Users discovered that queries about utilizing Huawei GPUs for local model setups trigger safety safeguards and route through frontier AI checkpoints.",
+      "tags": [
+        "ai",
+        "hardware",
+        "security"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5abc7ca0a5a51eb7",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "summary": "The Own Your Phone initiative focuses on user control and autonomy over personal mobile devices.",
+      "tags": [
+        "mobile",
+        "privacy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "7a819adb26042dab",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+      "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
+      "summary": "A satirical piece highlights music distribution and artist compensation issues through the lens of Spotify.",
+      "tags": [
+        "music",
+        "satire"
+      ],
+      "priority": false
+    },
+    {
+      "id": "099968e56a4f4528",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be…",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "20f060f5534f2dc4",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "summary": "Anna's Archive faces a major domain or availability shift, marking a notable moment for shadow libraries.",
+      "tags": [
+        "archiving",
+        "internet"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d231e2d2b40dc9d5",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "summary": "Article URL:\nhttps://windscribe.com/blog/windscribe-is-leaving-canada/\nComments URL:\nhttps://news.ycombinator.com/item?id=50926931\nPoints: 801\n# Comments: 169",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "afcfc50e7e8ca6d4",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "'Due process rights trampled': U.S. deported record number of unaccompanied kids in 2026",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
+      "summary": "Advocacy lawyers report that the US deported a record number of unaccompanied migrant children in 2026 amid a strained protective system.",
+      "tags": [
+        "immigration",
+        "legal",
+        "usa"
+      ],
+      "priority": false
+    },
+    {
+      "id": "69a5c02c39fae063",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "'Walking soccer' keeps athletes on the field into old age",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+      "summary": "Walking soccer has grown in popularity globally as a way for older athletes to maintain exercise and social connections with lower injury risks.",
+      "tags": [
+        "sports",
+        "aging",
+        "health"
+      ],
+      "priority": false
+    },
+    {
+      "id": "01ba87fbbb6c5fd2",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
+      "summary": "A new study indicates that the vast majority of patients seeking follow-up doctor visits after taking telemedicine abortion pills simply want confirmation that the treatment was successful.",
+      "tags": [
+        "health",
+        "study",
+        "abortion"
+      ],
+      "priority": false
+    },
+    {
+      "id": "77caaefdecfeef7f",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Federal prisons are at a breaking point. The head of the system says he has a plan",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
+      "summary": "The head of the Federal Bureau of Prisons outlined a plan to address severe staff shortages and deteriorating conditions across federal prison facilities.",
+      "tags": [
+        "prisons",
+        "government",
+        "justice"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d988c9146d4e3cd4",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Forget the resolutions. 5 shifts to unlock joy",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+      "summary": "Experts suggest shifting mindset toward contentment rather than rigorous life optimization as a strategy for finding joy in the new year.",
+      "tags": [
+        "lifestyle",
+        "mental-health"
+      ],
+      "priority": false
+    },
+    {
+      "id": "8ffdae5c94140b22",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia",
+      "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.\n(Image credit: Jim Watson)",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "c7c2e1063167e5b6",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+      "summary": "Philippine senators found Vice President Sara Duterte guilty of amassing unexplained wealth, resulting in her expulsion and a ban from public office.",
+      "tags": [
+        "philippines",
+        "politics",
+        "corruption"
+      ],
+      "priority": false
+    },
+    {
+      "id": "9f971ecf89510af1",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+      "summary": "Economists and analysts are examining the historical lessons of the 2000s China shock to better prepare the workforce for anticipated job disruptions from AI.",
+      "tags": [
+        "ai",
+        "economy",
+        "labor"
+      ],
+      "priority": false
+    },
+    {
+      "id": "c1fc0e71b7248c55",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+      "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+      "summary": "President Trump vetoed the Epstein transparency bill, and the Supreme Court agreed to hear the Justice Department's appeal regarding E. Jean Carroll's defamation case.",
+      "tags": [
+        "politics",
+        "supreme-court",
+        "usa"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3b8932e52bf420d6",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+      "summary": "US Census data shows that national population growth slowed sharply, with 17 states and Washington D.C. experiencing population declines.",
+      "tags": [
+        "census",
+        "demographics",
+        "usa"
+      ],
+      "priority": false
+    },
+    {
+      "id": "9f04dcddd25bf37d",
+      "source": "Politics",
+      "source_type": "rss",
+      "title": "Deluzio taps former Fetterman finance director as he readies Senate challenge",
+      "url": "https://www.politico.com/news/2026/12/16/deluzio-fetterman-finance-director-senate-01216701",
+      "summary": "Representative Chris Deluzio hired Senator John Fetterman's former finance director as he prepares for a potential primary challenge against Fetterman.",
+      "tags": [
+        "politics",
+        "elections",
+        "pennsylvania"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e88457d4a619c96c",
+      "source": "Politics",
+      "source_type": "rss",
+      "title": "Lutnick takes the hot seat",
+      "url": "https://www.politico.com/video/2026/12/17/lutnick-takes-the-hot-seat-2257094",
+      "summary": "Lutnick takes the hot seat\nlead image",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "0601a8457036bc66",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "datasette-enrichments 0.7a0",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "summary": "Datasette Enrichments released version 0.7a0, updating its UI to a modal dialog and integrating with Datasette Agent for data transformations.",
+      "tags": [
+        "datasette",
+        "release",
+        "data"
+      ],
+      "priority": false
+    },
+    {
+      "id": "aa07ce8c729f306e",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "summary": "A recent xkcd comic strip humorously explores themes related to internet history and generative AI friendships.",
+      "tags": [
+        "xkcd",
+        "ai",
+        "humor"
+      ],
+      "priority": false
+    },
+    {
+      "id": "6dc67fbeb41912b5",
+      "source": "Slow Boring",
+      "source_type": "substack",
+      "title": "Wednesday discussion post",
+      "url": "https://www.slowboring.com/p/wednesday-discussion-post-e0c",
+      "summary": "A weekly discussion post highlights ongoing experimentation with AI chart-making capabilities.",
+      "tags": [
+        "ai",
+        "community",
+        "discussion"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e5cb8dd4d86b356a",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "summary": "Retail staff reports indicate that Apple's Vision Pro is rarely stocked across Apple retail stores, with many employees perceiving it as a dead product.",
+      "tags": [
+        "apple",
+        "hardware"
+      ],
+      "priority": false
+    },
+    {
+      "id": "31b572f7f5cfa4c7",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "summary": "Claude updated its capabilities to let users trigger tasks, write emails by voice, and live translate conversations.",
+      "tags": [
+        "ai",
+        "anthropic",
+        "voice"
+      ],
+      "priority": false
+    },
+    {
+      "id": "92a4fa8bbd4c8a4b",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+      "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+      "summary": "Energy finance platform Crux raised a $100 million Series C round to help finance the surging electricity demand driven by AI infrastructure buildouts.",
+      "tags": [
+        "energy",
+        "ai",
+        "finance"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ae926ab7fe6c9442",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "summary": "Sworn statements from former researchers allege that commercial pressures and financial incentives at OpenAI and Anthropic have compromised internal safety standards.",
+      "tags": [
+        "ai",
+        "openai",
+        "anthropic"
+      ],
+      "priority": false
+    },
+    {
+      "id": "90b07790fd696288",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "summary": "Higgsfield co-founder discussed the factors driving the rapid growth and competitive strategy of their AI video startup.",
+      "tags": [
+        "ai",
+        "video",
+        "startups"
+      ],
+      "priority": false
+    },
+    {
+      "id": "41923902554880e5",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "summary": "AI app builder Lovable expanded its capabilities to let users create, test, and submit native iOS and Android apps.",
+      "tags": [
+        "ai",
+        "mobile",
+        "development"
+      ],
+      "priority": false
+    },
+    {
+      "id": "8308dd2d06ba369c",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "summary": "Commerce Secretary Howard Lutnick testified before the Senate Banking Committee regarding delays in blacklisting Megaspeed amid the Nvidia export controls scandal.",
+      "tags": [
+        "politics",
+        "hardware",
+        "policy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f148cb5cd363799a",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+      "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+      "summary": "Marathon Fusion is pivoting to become a full-stack nuclear fusion startup while initially focusing on medical applications for cancer treatment.",
+      "tags": [
+        "fusion",
+        "energy",
+        "science"
+      ],
+      "priority": false
+    },
+    {
+      "id": "78c9fc5c4ecdebd8",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "summary": "Meta's Muse agent gained the ability to generate and share images and videos across the company's various social media applications.",
+      "tags": [
+        "ai",
+        "meta",
+        "social-media"
+      ],
+      "priority": false
+    },
+    {
+      "id": "9e1d6470bf9b3928",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "summary": "Meta made the voice interaction model powering its Muse assistant available to developers for integration into apps.",
+      "tags": [
+        "ai",
+        "meta",
+        "development"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b2993ffde7892614",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "summary": "French startup Mistral released two new open-weight models aimed at competing with Chinese dominance in efficient open-source AI performance.",
+      "tags": [
+        "ai",
+        "mistral",
+        "open-source"
+      ],
+      "priority": false
+    },
+    {
+      "id": "c2d17e47b9ab3a87",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "summary": "Nvidia's board was instructed by lawmakers to testify publicly next year regarding allegations of AI chip smuggling to China.",
+      "tags": [
+        "nvidia",
+        "hardware",
+        "policy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "32d55af9875d58fb",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "summary": "Pocket reported selling 600,000 devices with an annualized revenue run-rate of $200 million as it prepares to launch a work automation agent.",
+      "tags": [
+        "hardware",
+        "business",
+        "ai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "64cd2275cc9f7a67",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+      "summary": "Startup Pool launched 'Sign in with Photos' developer tools, enabling users to share specific photos with apps without exposing their entire camera roll.",
+      "tags": [
+        "privacy",
+        "photos",
+        "software"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d9fa3ee8df926081",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+      "url": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+      "summary": "Readwise Books launched an all-in-one reading tracking app that combines reading statistics and AI tools across physical books, e-books, and audiobooks.",
+      "tags": [
+        "books",
+        "apps"
+      ],
+      "priority": false
+    },
+    {
+      "id": "4943dac2d7fff8b6",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Spotify now lets users upload and stream their own audio across devices",
+      "url": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
+      "summary": "With this update, Spotify is playing catchup with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "03ab06da58132790",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+      "summary": "Suno introduced a Spin feature that allows users to remix AI-generated music by altering instruments, tempo, styles, and lyrics without writing prompts.",
+      "tags": [
+        "ai",
+        "music",
+        "software"
+      ],
+      "priority": false
+    },
+    {
+      "id": "10d8773d528b991f",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+      "url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+      "summary": "Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to \"excessive and compulsive use of its service,\" the commission said in its announcement on Thursday.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "c8193ebe85b5c877",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "Is It Over for Nvidia? Plus. . .",
+      "url": "https://www.thefp.com/p/is-it-over-for-nvidia-plus-daylight-saving-alex-pretti-more",
+      "summary": "Recent developments cover Jensen Huang's ongoing challenges at Nvidia, the Supreme Court agreeing to hear E. Jean Carroll's defamation case appeal, and a DOJ emergency alert breach.",
+      "tags": [
+        "news",
+        "politics",
+        "nvidia"
+      ],
+      "priority": false
+    },
+    {
+      "id": "cfa1d1534ce1d911",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "Ross Douthat: The AI Builders Losing Faith in the Future",
+      "url": "https://www.thefp.com/p/ross-douthat-the-ai-builders-losing-faith-tech-business",
+      "summary": "Ross Douthat explores an emerging school of thought among AI builders who harbor deep pessimism about the long-term future of advanced technology.",
+      "tags": [
+        "ai",
+        "opinion",
+        "future"
+      ],
+      "priority": false
+    },
+    {
+      "id": "54f706061511a1dd",
+      "source": "The Marginalian",
+      "source_type": "rss",
+      "title": "How to Hold Yourself",
+      "url": "https://www.themarginalian.org/2026/12/16/wood/",
+      "summary": "An essay reflects on emotional trauma, personal resilience, and finding comfort through artistic expressions of self-compassion.",
+      "tags": [
+        "culture",
+        "psychology",
+        "essay"
+      ],
+      "priority": false
+    },
+    {
+      "id": "0ee0e935dc13662f",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "GTA VI had the biggest game launch in US history",
+      "url": "https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us",
+      "summary": "Circana data revealed that Grand Theft Auto VI achieved the biggest video game launch in US history by dollar sales and became the best-selling game on PS5 and Xbox Series X/S for November.",
+      "tags": [
+        "gaming",
+        "business"
+      ],
+      "priority": false
+    },
+    {
+      "id": "6a4a893fb1ac6d70",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "GTA VI has made me obsessed with virtual photography",
+      "url": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
+      "summary": "Grand Theft Auto VI players are utilizing the game's Photo Studio tool to explore virtual photography within its detailed open world.",
+      "tags": [
+        "gaming",
+        "photography"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d182b6c4a953c342",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Spotify will let you stream your own uploaded music and podcast files anywhere",
+      "url": "https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing",
+      "summary": "Spotify is rolling out a\nlocal files update\non mobile and desktop for free and Premium users that lets you upload audio from your devices to the cloud so you can listen to it on other devices, like your phone, smart home speaker, TV, or anywhere else where you can stream Spotify.…",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "541bc2917feb03d9",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+      "url": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+      "summary": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The\nEuropean Commission says\nit found that TikTok features such as infinite scroll, autoplay, short…",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "3dbb57249b9861fe",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "summary": "Major financial institutions have updated their terms to warn customers that they remain responsible for any financial actions and transactions initiated by authorized AI agents.",
+      "tags": [
+        "banking",
+        "ai",
+        "finance"
+      ],
+      "priority": false
+    },
+    {
+      "id": "751aa58bdca34c5b",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "summary": "Anthropic's Claude desktop app introduced a quick write beta feature allowing users to dictate text directly into other applications using keyboard shortcuts.",
+      "tags": [
+        "ai",
+        "anthropic",
+        "software"
+      ],
+      "priority": false
+    }
+  ],
+  "counts": {
+    "new_items": 113,
+    "summarized": 84,
+    "skipped_promos": 2,
+    "filtered_by_rules": 27,
+    "sources": 13,
+    "email_items_omitted": 0
+  }
+}
