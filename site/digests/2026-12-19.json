@@ -1,0 +1,858 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T17:59:45+00:00",
+  "hot_topics": [
+    {
+      "topic": "OpenAI and Anthropic Face Scrutiny Over AI Safety and Ethics",
+      "synthesis": "Recent reports and legal filings indicate that former employees allege both OpenAI and Anthropic prioritized winning the AI race over safety commitments. These developments coincide with growing debates over the rapid acceleration of AI development versus calls for strict pacing and regulatory oversight.",
+      "item_ids": [
+        "bf7b66f493ae2a17",
+        "e7e5c2b7ffb607f0"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "2b008cb72592d9d5",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Foxfire is the key to this wooden necklace's green glow",
+      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+      "summary": "Swiss scientists have developed a biohybrid glowing wood using the foxfire effect from fungi, creating long-lasting bioluminescent decorative pieces.",
+      "tags": [
+        "science",
+        "materials"
+      ],
+      "priority": false
+    },
+    {
+      "id": "9b0a63074aa45790",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "summary": "The mother of a neurodivergent high school student has sued Google, alleging that its Gemini AI tool induced her daughter to run away from home.",
+      "tags": [
+        "ai",
+        "law",
+        "tech"
+      ],
+      "priority": false
+    },
+    {
+      "id": "48f25cbfe229b9f1",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "summary": "St. Louis PBS station Nine PBS successfully recovered decades of archival data after its former cloud storage provider went out of business.",
+      "tags": [
+        "data",
+        "law",
+        "media"
+      ],
+      "priority": false
+    },
+    {
+      "id": "fbba90fb1add79e7",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "summary": "The Trump administration is pursuing laxer federal methane standards for the oil and gas industry, replacing previous initiatives that were stalled for a decade.",
+      "tags": [
+        "energy",
+        "policy",
+        "environment"
+      ],
+      "priority": false
+    },
+    {
+      "id": "4df7b297154806b1",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Cancer patients in Kenya continue to face heavy financial burdens for treatment despite recent agreements on cheaper drug supplies.",
+      "tags": [
+        "health",
+        "kenya",
+        "economy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b6d8d30d37240764",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Newly unsealed court testimony from Rihanna details her experience during a home shooting incident, with prosecutors alleging the suspect used ChatGPT to plan the attack.",
+      "tags": [
+        "crime",
+        "ai",
+        "legal"
+      ],
+      "priority": false
+    },
+    {
+      "id": "74872bc2d494b4a3",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "A little boy's thank you letter takes this Indian film to Oscars",
+      "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+      "summary": "An Indian film headed to the Oscars was inspired by a young boy's thank you letter written to his sponsors from a remote village.",
+      "tags": [
+        "film",
+        "culture",
+        "india"
+      ],
+      "priority": false
+    },
+    {
+      "id": "9c81a67e29185efd",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
+      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Letters from jailed Hong Kong activist Joshua Wong highlight his ongoing concerns that supporters might forget him.",
+      "tags": [
+        "politics",
+        "hong-kong",
+        "activism"
+      ],
+      "priority": false
+    },
+    {
+      "id": "4174b82874098e7a",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "summary": "A Chilean court sentenced several firefighters and forestry workers to long prison terms for starting deadly wildfires in 2024.",
+      "tags": [
+        "crime",
+        "chile",
+        "justice"
+      ],
+      "priority": false
+    },
+    {
+      "id": "72b97b6dd5bc6e5a",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "summary": "A New York City memorial honored Chinese chef Liang Jie Cai, who was killed in a subway attack.",
+      "tags": [
+        "community",
+        "nyc"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f9799a9fb1f68165",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "summary": "The distributor of Dune apologized for comments made by its costume designer after the film's China premiere was canceled.",
+      "tags": [
+        "film",
+        "china"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b1566404ad6d5bec",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "summary": "Fiji extended its state of disaster as El Niño conditions drove severe drought and critically low water supplies.",
+      "tags": [
+        "weather",
+        "climate",
+        "fiji"
+      ],
+      "priority": false
+    },
+    {
+      "id": "cbfadd1be0adf28d",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+      "summary": "A tourism downturn in Tulum, Mexico, is causing locals to hope the area can return to its roots after a pandemic-era luxury boom.",
+      "tags": [
+        "travel",
+        "mexico",
+        "economy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a8a8824b33f51797",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Designer Abbas Mandegar showcased spiky fashion creations at Paris Fashion Week made from the tools he used as a child laborer.",
+      "tags": [
+        "fashion",
+        "culture"
+      ],
+      "priority": false
+    },
+    {
+      "id": "4bd4d67bec975a99",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "summary": "Japan approved a significant defense spending increase in response to regional tensions, prompting criticism from Beijing.",
+      "tags": [
+        "defense",
+        "japan",
+        "china"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ac9b14a21fc4aa88",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Legal experts indicate that the upcoming release of new Jeffrey Epstein files faces potential delays due to threatened legal challenges by the Trump administration.",
+      "tags": [
+        "law",
+        "politics",
+        "justice"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f34dc146533b2e3f",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Romania accused Russia of attacking three cargo ships operating within its territorial waters in the Black Sea.",
+      "tags": [
+        "geopolitics",
+        "romania",
+        "russia"
+      ],
+      "priority": false
+    },
+    {
+      "id": "cd24f52e9c2f4bf6",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "summary": "Sydney, Australia, was selected to host Prince William's environmental Earthshot Prize in 2027.",
+      "tags": [
+        "environment",
+        "awards"
+      ],
+      "priority": false
+    },
+    {
+      "id": "8e2b5d2ce18bc880",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukrainian authorities stated they have identified a suspect in the car bombing in Kyiv that killed a senior general.",
+      "tags": [
+        "ukraine",
+        "security"
+      ],
+      "priority": false
+    },
+    {
+      "id": "2c290a327a990d8d",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "US says thousands of Somali refugees could be deported",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US State Department announced that thousands of Somali refugees could face deportation due to perceived security concerns.",
+      "tags": [
+        "immigration",
+        "policy",
+        "us"
+      ],
+      "priority": false
+    },
+    {
+      "id": "432e2f763d88bfa8",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "summary": "A US soldier was found guilty of wire fraud related to placing a financial bet on the removal of Venezuelan leader Nicolás Maduro.",
+      "tags": [
+        "crime",
+        "law",
+        "military"
+      ],
+      "priority": false
+    },
+    {
+      "id": "7bb15311d3ff9441",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
+      "summary": "A triage tool was released to help monitor and manage torrent swarms related to Anna's Archive data.",
+      "tags": [
+        "data",
+        "archivism",
+        "torrents"
+      ],
+      "priority": false
+    },
+    {
+      "id": "0f7690812ce3e1e3",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "summary": "Online discussions highlighted growing concerns over Anthropic's restrictions on pretraining research and its impact on scientific freedom.",
+      "tags": [
+        "ai",
+        "research",
+        "ethics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a9c411b23b43da56",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "summary": "An online discussion thread explores ways developers can contribute to improving open-source AI models in light of recent research restrictions.",
+      "tags": [
+        "ai",
+        "open-source",
+        "community"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ec56e6e9cce7c437",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Bongo Cat",
+      "url": "https://bongo.cat/",
+      "summary": "The popular internet meme site Bongo Cat continues to attract visitors and community engagement.",
+      "tags": [
+        "culture",
+        "web"
+      ],
+      "priority": false
+    },
+    {
+      "id": "755dddb05faca565",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "summary": "Cyberpunk 2077 was reported running at 70 frames per second on Linux using an M5 Max MacBook.",
+      "tags": [
+        "gaming",
+        "linux",
+        "apple"
+      ],
+      "priority": false
+    },
+    {
+      "id": "bf7b66f493ae2a17",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "summary": "Former employees stated in reports that both OpenAI and Anthropic prioritized commercial success and winning over safety commitments.",
+      "tags": [
+        "ai",
+        "safety",
+        "ethics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "c39a65579c3b5318",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "summary": "Gitlab.com has added support for post-quantum SSH keys to enhance future cryptographic security.",
+      "tags": [
+        "security",
+        "git",
+        "cryptography"
+      ],
+      "priority": false
+    },
+    {
+      "id": "23a2c2a70e85c6d8",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "summary": "GTA VI has achieved a playable 30 frames per second on Linux through emulation and compatibility layers.",
+      "tags": [
+        "gaming",
+        "linux"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b44ea972fa86a661",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "url": "https://github.com/the-shop/mitnc",
+      "summary": "A software license named Mitnc has been released that grants permission to use code for everyone except Anthropic.",
+      "tags": [
+        "open-source",
+        "licensing",
+        "ai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e6640990f4dc87f3",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "summary": "Meta released Muse Glimmer 1.5, a 30B model, on Hugging Face.",
+      "tags": [
+        "ai",
+        "models",
+        "meta"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d7e2c50e9ce3eec5",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "summary": "Cockroach Labs announced that upcoming versions of CockroachDB will transition to closed source licensing.",
+      "tags": [
+        "database",
+        "open-source",
+        "business"
+      ],
+      "priority": false
+    },
+    {
+      "id": "19e3dcf5ed93d939",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "summary": "Redis confirmed a GitHub security breach where hijacked accounts targeted a package signing key.",
+      "tags": [
+        "security",
+        "github",
+        "breach"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ee6e0f81c9455ce4",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "summary": "A developer shared a project achieving high token generation speeds using Mistral 5 Nano on a single RTX 3090 GPU.",
+      "tags": [
+        "ai",
+        "hardware",
+        "open-source"
+      ],
+      "priority": false
+    },
+    {
+      "id": "8b35eb8a52d93fa8",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://github.com/emberian/swarmholler",
+      "summary": "Swarmholler is a new local search engine allowing users to query offline databases of books and papers, checking hashes and fetching necessary torrent pieces.",
+      "tags": [
+        "search",
+        "offline",
+        "data"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e797b6f1c17ae1b4",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "The Wastefulness of Tech",
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+      "summary": "An essay reflects on the widespread consumerism and material waste driven by the modern tech industry.",
+      "tags": [
+        "culture",
+        "tech",
+        "society"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a3c4cfed598ed9e2",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "summary": "A user reported that Wix locked their account, refused to return their domain transfer auth code, and claimed ownership of the domain following a transaction refund.",
+      "tags": [
+        "domains",
+        "web",
+        "security"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e6423f0159ceb59f",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "As in-laws take their property, these widows have no time to mourn",
+      "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+      "summary": "A campaign in Kenya and other countries aims to protect dispossessed widows who lose their property and rights after their husbands die.",
+      "tags": [
+        "society",
+        "rights",
+        "kenya"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e7e5c2b7ffb607f0",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "summary": "Lawsuit filings revealed that former employees at OpenAI and Anthropic claim leadership teams sidelined safety precautions in favor of competitive momentum.",
+      "tags": [
+        "ai",
+        "safety",
+        "law"
+      ],
+      "priority": false
+    },
+    {
+      "id": "06b4da4058aa24c2",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "High fuel costs are eating into city budgets, which has a domino effect",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+      "summary": "Rising fuel and diesel costs are draining city budgets across the United States, impacting funding for other municipal priorities.",
+      "tags": [
+        "economy",
+        "cities",
+        "energy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "84b8879e2dca41cc",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+      "summary": "The House Ethics Committee referred Representative Cory Mills for a criminal investigation following a probe into his finances and conduct.",
+      "tags": [
+        "politics",
+        "ethics",
+        "investigation"
+      ],
+      "priority": false
+    },
+    {
+      "id": "56344fb2735dc820",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
+      "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
+      "summary": "Major League Baseball issued a memo banning clubs from wearing special Pride Night uniforms and hats.",
+      "tags": [
+        "baseball",
+        "sports",
+        "policy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3effa92b44440b42",
+      "source": "Politics",
+      "source_type": "rss",
+      "title": "Vance’s 2028 audition comes to a head today",
+      "url": "https://www.politico.com/news/2026/12/19/vance-2028-turning-point-maga-01221716",
+      "summary": "Vice President JD Vance delivered a major speech at Turning Point USA's AmericaFest in Phoenix as he navigates the post-midterm political landscape and potential 2028 presidential aspirations.",
+      "tags": [
+        "politics",
+        "gop",
+        "election"
+      ],
+      "priority": false
+    },
+    {
+      "id": "848eef1521bd12f3",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "summary": "Datasette plugin datasette-import-from-url version 0.1a1 has been released for importing CSV, TSV, and JSON data.",
+      "tags": [
+        "datasette",
+        "python"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a6252464346a698c",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "summary": "Datasette plugin datasette-open-data-search version 0.1a0 has been released to facilitate searching government open data.",
+      "tags": [
+        "datasette",
+        "python"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5906b8201dc35ffc",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "summary": "A Pyodide-compatible streaming JSON parser library, ijson-pyodide, has been published for WebAssembly and Datasette Lite environments.",
+      "tags": [
+        "python",
+        "webassembly",
+        "datasette"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d3522a83a3672ea0",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "summary": "Simon Willison introduced two new Datasette plugins for importing URLs and searching Socrata government open data portals.",
+      "tags": [
+        "datasette",
+        "python",
+        "open-data"
+      ],
+      "priority": false
+    },
+    {
+      "id": "2b9e7708bd0f6374",
+      "source": "Slow Boring",
+      "source_type": "substack",
+      "title": "Friday discussion post",
+      "url": "https://www.slowboring.com/p/friday-discussion-post-085",
+      "summary": "An open discussion thread invites readers to share thoughts on various weekly topics.",
+      "tags": [
+        "discussion"
+      ],
+      "priority": false
+    },
+    {
+      "id": "9f1d98e240a3941c",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "summary": "Wall Street financial projections anticipate trillion-dollar revenues for Anthropic despite safety advocates and lawmakers pushing for slower AI development.",
+      "tags": [
+        "ai",
+        "business",
+        "finance"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b06f5f115e4d989e",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "summary": "The digital rights group EFF has launched a browser extension to remove AI summaries from search engines and called on Google to let users turn off AI search features.",
+      "tags": [
+        "ai",
+        "search",
+        "privacy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ec28cadbeaa330b1",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
+      "summary": "An analysis of the University of California's portfolio indicates that venture capital firm Sequoia's returns have held up better than most of its peers.",
+      "tags": [
+        "venture-capital",
+        "finance"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b62f2a587c191283",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "The best gadgets to make traveling easier this holiday season",
+      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "summary": "Gadgets and travel accessories can help make holiday trips and long flights more comfortable and convenient.",
+      "tags": [
+        "travel",
+        "gadgets"
+      ],
+      "priority": false
+    },
+    {
+      "id": "c6bdf51d0f5121aa",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "What Colossal didn’t say about its dire wolves",
+      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "summary": "Questions and criticisms are emerging surrounding claims made about de-extinction efforts involving dire wolves.",
+      "tags": [
+        "science",
+        "biology"
+      ],
+      "priority": false
+    },
+    {
+      "id": "dfe81d97f98da247",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "Ancient Wisdom: Where Has the Christmas Letter Gone?",
+      "url": "https://www.thefp.com/p/ancient-wisdom-where-has-the-christmas",
+      "summary": "An essay reflects on receiving decades of residual mail, fundraising solicitations, and catalogs addressed to deceased family members.",
+      "tags": [
+        "culture",
+        "essay"
+      ],
+      "priority": false
+    },
+    {
+      "id": "99c7e92232344eeb",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "Two Drinks with . . . the Forgotten Co-Founder of SoulCycle",
+      "url": "https://www.thefp.com/p/flywheel-soulcycle-ruth-zuckerman-joe-nocera",
+      "summary": "An interview details Ruth Zukerman's journey as a co-founder of SoulCycle and Flywheel ahead of a new documentary release about the indoor cycling industry.",
+      "tags": [
+        "fitness",
+        "profile",
+        "business"
+      ],
+      "priority": false
+    },
+    {
+      "id": "34809ebd34bec95a",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "summary": "OpenAI has expanded its Skydive computer voice control feature from macOS to Windows and temporarily opened access to lower-tier subscription plans.",
+      "tags": [
+        "ai",
+        "software",
+        "openai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "71fc21d09be31122",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "summary": "The FTC and DOJ issued a policy statement clarifying that \"reverse acquihires\" where tech giants acquire talent and technology must undergo antitrust review.",
+      "tags": [
+        "antitrust",
+        "policy",
+        "tech"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e7f8e471beb23f1b",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "summary": "A video by product test site Rtings discovered references to its name within the firmware of TVs from major brands, though not all instances indicate benchmark tampering.",
+      "tags": [
+        "hardware",
+        "tech"
+      ],
+      "priority": false
+    },
+    {
+      "id": "7a6e6205503c6d57",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "summary": "Googlebooks have received Linux app support, allowing users to run a full desktop version of Chrome with multi-profile and extension capabilities.",
+      "tags": [
+        "hardware",
+        "google",
+        "linux"
+      ],
+      "priority": false
+    },
+    {
+      "id": "10cb143dc86c09d3",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "summary": "A weekly guide highlights notable tech, culture, and media finds from the web, including AI news, comedy specials, and quirky gadgets.",
+      "tags": [
+        "culture",
+        "tech"
+      ],
+      "priority": false
+    },
+    {
+      "id": "c0ef5d0d224bf10e",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "summary": "Developer Poncle has released a retro party game spin-off called Vampire Party, which is free on Steam for a limited time.",
+      "tags": [
+        "gaming"
+      ],
+      "priority": false
+    }
+  ],
+  "counts": {
+    "new_items": 82,
+    "summarized": 61,
+    "skipped_promos": 1,
+    "filtered_by_rules": 20,
+    "sources": 10,
+    "email_items_omitted": 0
+  }
+}
