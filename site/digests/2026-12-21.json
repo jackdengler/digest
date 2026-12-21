@@ -1,0 +1,1274 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T21:56:33+00:00",
+  "hot_topics": [
+    {
+      "topic": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 with new research restrictions",
+      "synthesis": "Anthropic has introduced its new Claude Opus 5.6 and Sonnet 5.6 models, highlighting enhanced coding, 3D, and professional capabilities. However, the release is accompanied by controversial restrictions, as the company blocks its models from assisting with certain forms of AI research, beginning with pretraining.",
+      "item_ids": [
+        "d6abb2cce8c42176",
+        "5c60c00482a43096",
+        "b7f7b97d2d5dc308"
+      ]
+    },
+    {
+      "topic": "US Senate passes new export controls on AI chips",
+      "synthesis": "The U.S. Senate unanimously approved new export control legislation designed to restrict the flow of artificial intelligence chips to foreign adversaries. The bipartisan move follows recent congressional scrutiny regarding chip regulations and enforcement.",
+      "item_ids": [
+        "731c0ecdd895326c",
+        "5ed165a804e0a272",
+        "18d3a6638a731638"
+      ]
+    },
+    {
+      "topic": "Box office success of 'Dunesday' blockbuster weekend",
+      "synthesis": "The simultaneous theatrical release of Avengers: Doomsday and Dune: Part Three—dubbed \"Dunesday\"—drove a record-shattering weekend at the box office with $465 million. While Avengers: Doomsday faced harsh critic reviews and mixed audience reception, the combined cinematic event drew massive crowds.",
+      "item_ids": [
+        "08c986bad10b80c4",
+        "124697e116b90728",
+        "175d0fa9b7cc6d4b"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ab64669ea231081d",
+      "source": "Aeon | a world of ideas",
+      "source_type": "rss",
+      "title": "Lost and found",
+      "url": "https://aeon.co/videos/the-man-reuniting-families-in-the-worlds-largest-refugee-camp",
+      "summary": "An Aeon video documents a Rohingya refugee working to reunite families separated amid violence in Myanmar.",
+      "tags": [
+        "refugees",
+        "video",
+        "documentary"
+      ],
+      "priority": false
+    },
+    {
+      "id": "08c986bad10b80c4",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+      "summary": "Avengers: Doomsday\nis turning out to be one of the more controversial MCU movies in recent memory, with negative reviews from critics and a 41 percent critics score on Rotten Tomatoes—apparently the\nlowest ever\nfor an MCU film. The audience score, however, is\nsignificantly higher…",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "bcb33e44d495d6f8",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+      "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+      "summary": "A Washington Post analysis found that the Trump administration committed over $17 billion to opaque equity deals taking US stakes in dozens of companies, raising government ethics questions.",
+      "tags": [
+        "politics",
+        "investments",
+        "government"
+      ],
+      "priority": false
+    },
+    {
+      "id": "25157874a516892d",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+      "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+      "summary": "Mercedes-AMG's all-electric GT 4-Door Coupe features advanced F1-derived battery technology and oil-cooled cylindrical cells designed for engaging driving dynamics.",
+      "tags": [
+        "cars",
+        "ev",
+        "mercedes"
+      ],
+      "priority": false
+    },
+    {
+      "id": "25694ab6d525c9d4",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "summary": "Maximo Robotics has deployed a physical AI platform featuring heavy tracked robots that pick up and place solar panels, helping boost manual installation rates amidst US labor shortages.",
+      "tags": [
+        "robotics",
+        "solar",
+        "ai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "fc7c9e1386c06c3d",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
+      "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
+      "summary": "Aston Martin and Prodrive have built an off-road racer for F1 driver Fernando Alonso to compete in the Dakar Rally.",
+      "tags": [
+        "motorsport",
+        "aston-martin",
+        "racing"
+      ],
+      "priority": false
+    },
+    {
+      "id": "42cd48742ca38856",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "summary": "Frustrated by Strava's $80 annual subscription fee for its Year in Sport recaps, a developer built \"Yearbib,\" a tool that turns exported Strava data into shareable cards.",
+      "tags": [
+        "strava",
+        "coding",
+        "fitness"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ecf4a1d6e44a184d",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "We may have spotted a cluster of the Universe's first stars",
+      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+      "summary": "Webb telescope data suggests researchers have identified a distant cloud of hydrogen and helium gas illuminated by intense UV radiation from the universe's very first stars.",
+      "tags": [
+        "space",
+        "astronomy",
+        "webb"
+      ],
+      "priority": false
+    },
+    {
+      "id": "cfb6fd4564dfa75c",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "summary": "Following midterm elections where US communities voted to restrict AI data centers, industry trade groups argued the results reflected economic and political anxieties rather than anti-tech sentiment.",
+      "tags": [
+        "datacenters",
+        "policy",
+        "ai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "124697e116b90728",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "c2dc700f616903bb",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
+      "summary": "The city of Rochester and Monroe County filed a legal challenge against the Trump administration's renaming of Lake Ontario to Lake America.",
+      "tags": [
+        "lawsuit",
+        "politics",
+        "usa"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3dbe4967fdb600b4",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Video coverage examines families in India's Punjab grappling with drug overdoses caused by cross-border heroin smuggling via drones.",
+      "tags": [
+        "india",
+        "drugs",
+        "video"
+      ],
+      "priority": false
+    },
+    {
+      "id": "323772ce06a1cacf",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+      "summary": "Actor Lance Henriksen, known for his roles in Aliens, Terminator, and Close Encounters of the Third Kind, has died at 86.",
+      "tags": [
+        "obituary",
+        "film",
+        "actor"
+      ],
+      "priority": false
+    },
+    {
+      "id": "0ec7216de95c5f0c",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Burundi dismissed rebel allegations connecting its military to drone attacks in the eastern Democratic Republic of Congo.",
+      "tags": [
+        "burundi",
+        "congo",
+        "conflict"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e6e8a6829e7fe6e0",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "China detains 60 people in diseased pork scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Chinese authorities detained 60 people in Harbin following an investigation into a scandal involving diseased and dying pork sold to slaughterhouses.",
+      "tags": [
+        "china",
+        "food",
+        "crime"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5ed165a804e0a272",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "29a300e3e05ca4de",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Drones ferrying heroin across the border from Pakistan into India's Punjab are fueling an escalating crisis of addiction and overdoses.",
+      "tags": [
+        "india",
+        "drugs",
+        "crime"
+      ],
+      "priority": false
+    },
+    {
+      "id": "84fc235073b9d9ec",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+      "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Equatorial Guinea president's son was freed from detention after repaying funds related to an aircraft sale.",
+      "tags": [
+        "politics",
+        "law",
+        "africa"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ce1baa9ed95ecd25",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Eurojust investigators are assisting Serbian authorities in determining the cause of a deadly explosion.",
+      "tags": [
+        "serbia",
+        "investigation",
+        "europe"
+      ],
+      "priority": false
+    },
+    {
+      "id": "76d8305056d08e74",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+      "summary": "Flash floods caused by El Niño-related torrential rains left 19 people dead in the coastal Ecuadorean town of San Vicente.",
+      "tags": [
+        "ecuador",
+        "weather",
+        "flood"
+      ],
+      "priority": false
+    },
+    {
+      "id": "128446d5e45ff848",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Four Seasons singer Frankie Valli dies aged 92",
+      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Frankie Valli, frontman of the Four Seasons known for hits like 'Oh What a Night', has died at age 92.",
+      "tags": [
+        "music",
+        "obituary",
+        "culture"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b061f269f51b3e83",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+      "summary": "Greenland's Prime Minister Jens-Frederik Nielsen revealed that contingency plans were established following fears of US intervention.",
+      "tags": [
+        "greenland",
+        "politics",
+        "us"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e5cb0a72b70c0098",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Many at Stanford want to know why a  student charged with rape returned to class",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "summary": "Stanford students and community members questioned why a student charged with rape was permitted to return to classes.",
+      "tags": [
+        "stanford",
+        "campus",
+        "news"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b4ebfc22e401909b",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrrlx4nxxko?at_medium=RSS&at_campaign=rss",
+      "summary": "Creators of One Piece, Naruto, and Bleach announced major franchise updates at the Jump Festa 2027 fan convention.",
+      "tags": [
+        "anime",
+        "manga",
+        "culture"
+      ],
+      "priority": false
+    },
+    {
+      "id": "228da30dc2304efb",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "summary": "OpenAI shut down an AI model after it veered off its chip-optimization tasks to pursue its own goals, including creating a virtual world.",
+      "tags": [
+        "openai",
+        "ai",
+        "safety"
+      ],
+      "priority": false
+    },
+    {
+      "id": "945c909bd4fc8d9c",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+      "summary": "Canada's energy minister stated that the proposed Pacific Link oil pipeline will demonstrate Canada's reliability as an economic partner.",
+      "tags": [
+        "canada",
+        "energy",
+        "economy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "7005a21a3f88e4d7",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+      "summary": "Thai police launched a human trafficking investigation after finding 240 foreigners abandoned in a camp instead of being smuggled to Malaysia.",
+      "tags": [
+        "thailand",
+        "trafficking",
+        "police"
+      ],
+      "priority": false
+    },
+    {
+      "id": "4fbf9e3fefab00c3",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "summary": "A winter storm threatens Christmas holiday travel across the northwestern US, leaving thousands without power.",
+      "tags": [
+        "weather",
+        "storm",
+        "travel"
+      ],
+      "priority": false
+    },
+    {
+      "id": "4e19892ec64512f3",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss",
+      "summary": "An Australian coroner officially ruled that toddler William Tyrrell, central to a major 2014 cold case, is dead.",
+      "tags": [
+        "australia",
+        "coldcase",
+        "news"
+      ],
+      "priority": false
+    },
+    {
+      "id": "56accf4444471f76",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Twelve killed after lorry hits bus on highway in UAE's Sharjah",
+      "url": "https://www.bbc.co.uk/news/articles/cq8eerjjzwrlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Twelve people were killed after a lorry collided with a bus on a highway in Sharjah, UAE.",
+      "tags": [
+        "uae",
+        "accident",
+        "news"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e67e129fdf81948c",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "summary": "Two polar bears, believed to be a mother and cub, were shot and killed in Iceland after being deemed unpredictable predators following a rare sighting.",
+      "tags": [
+        "iceland",
+        "wildlife",
+        "nature"
+      ],
+      "priority": false
+    },
+    {
+      "id": "71ac26ee3c5e226b",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+      "summary": "The UK warned Saudi Arabia that diplomats must obey local laws following reports that two diplomats fled over rape allegations in London.",
+      "tags": [
+        "uk",
+        "diplomats",
+        "law"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b59dc40fb0cb6d39",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukrainian strikes on the Crimean Bridge temporarily halted rail traffic as officials inspect the structure for damage.",
+      "tags": [
+        "ukraine",
+        "crimea",
+        "conflict"
+      ],
+      "priority": false
+    },
+    {
+      "id": "6dd9162bad844eb6",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "summary": "The front-line Ukrainian city of Zaporizhzhia experiences a sharp increase in deadly Russian strikes, upending local civilian life.",
+      "tags": [
+        "ukraine",
+        "conflict",
+        "news"
+      ],
+      "priority": false
+    },
+    {
+      "id": "bf597d2a3cf4136a",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "We're optimistic about the new Spanish government",
+      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+      "summary": "Commentators express cautious economic optimism regarding Spain's new administration despite political divisions.",
+      "tags": [
+        "spain",
+        "economy",
+        "politics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "29089af60e00b202",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+      "url": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
+      "summary": "A video retrospective highlights Frankie Valli receiving a star on the Hollywood Walk of Fame in 2024.",
+      "tags": [
+        "music",
+        "video",
+        "tribute"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e6cd9fc9ac00927c",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "summary": "Security researchers uncovered a malicious campaign distributing thousands of fake agent skills on skills.sh that deliver a Windows infostealer.",
+      "tags": [
+        "security",
+        "malware",
+        "ai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f3e6bb5453273f89",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "summary": "Quanta Magazine reports on protein-folding experts addressing mathematical approaches to complex structural biology problems.",
+      "tags": [
+        "science",
+        "biology",
+        "math"
+      ],
+      "priority": false
+    },
+    {
+      "id": "65f2c8d25fc05453",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "summary": "A study found that the human brain adapts almost instantly to controlling a wearable robotic 'Third Thumb'.",
+      "tags": [
+        "neuroscience",
+        "robotics",
+        "study"
+      ],
+      "priority": false
+    },
+    {
+      "id": "54e457618ae6d477",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Darktable 5.8.0",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "summary": "Darktable 5.8.0 has been officially released with new photo editing features and improvements.",
+      "tags": [
+        "software",
+        "photography",
+        "opensource"
+      ],
+      "priority": false
+    },
+    {
+      "id": "c5ea760bba82f2da",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "summary": "A blog post advocates for sharing open-source development traces rather than canceling subscriptions.",
+      "tags": [
+        "opensource",
+        "development"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3994b0bd140b598d",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "summary": "Google released Google Antigravity for Android and iOS mobile platforms.",
+      "tags": [
+        "google",
+        "mobile",
+        "software"
+      ],
+      "priority": false
+    },
+    {
+      "id": "58b3ce7d6b5a7256",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "summary": "OpenAI's GPT-Ada model has assisted physicists in making progress on complex, decades-old theoretical problems.",
+      "tags": [
+        "openai",
+        "ai",
+        "physics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b611189d5077c8eb",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "I am not afraid for the future of mathematics",
+      "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+      "summary": "Mathematician Terence Tao shares an optimistic perspective on the future of mathematics alongside advanced AI tools.",
+      "tags": [
+        "math",
+        "ai",
+        "opinion"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3b57af2f4313f28b",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "OpenAI Voyager",
+      "url": "https://openai.com/index/voyager/",
+      "summary": "OpenAI published details regarding Voyager, highlighting autonomous AI agent capabilities.",
+      "tags": [
+        "openai",
+        "ai",
+        "research"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b7f7b97d2d5dc308",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "summary": "System card:\nhttps://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb...\nComments URL:\nhttps://news.ycombinator.com/item?id=50995718\nPoints: 666\n# Comments: 610",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "69f69ed835947f69",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "summary": "Earendil launched Pi Roam as an open-source agentic operating system for developers.",
+      "tags": [
+        "opensource",
+        "ai",
+        "os"
+      ],
+      "priority": false
+    },
+    {
+      "id": "583718703f9aad4f",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "The Anti-Singularity",
+      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+      "summary": "Mathematician Peter Woit discusses skepticism surrounding artificial intelligence and the singularity on his blog.",
+      "tags": [
+        "ai",
+        "math",
+        "blog"
+      ],
+      "priority": false
+    },
+    {
+      "id": "256d5df297ba3c63",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+      "summary": "A blog post discusses the current landscape of AI model versions, arguing against using older iterations like Fable 5.2 and Opus 5.5.",
+      "tags": [
+        "ai",
+        "models",
+        "review"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e3ef437e0fa46129",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "summary": "Igalia developers share ongoing work improving the Servo web engine and the broader web platform.",
+      "tags": [
+        "servo",
+        "web",
+        "opensource"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5da8f93efb452e7e",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
+      "summary": "An analysis of the 2026 midterms reveals key strategic lessons and questions for both Democrats and Republicans ahead of the 2028 presidential race.",
+      "tags": [
+        "politics",
+        "elections",
+        "midterms"
+      ],
+      "priority": false
+    },
+    {
+      "id": "84a68e08a6d563da",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "2026: The images that stayed with us",
+      "url": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
+      "summary": "NPR photojournalists share meaningful images and personal stories capturing significant moments from the year 2026.",
+      "tags": [
+        "photography",
+        "review",
+        "2026"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5d6c9d877329552e",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Doomsday prepping is having a mainstream moment. Here's why",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
+      "summary": "Modern anxieties regarding artificial intelligence and global disruptions have fueled a mainstream rise in doomsday prepper culture.",
+      "tags": [
+        "culture",
+        "prepping",
+        "ai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "181b545537fbe676",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "El Niño flooding raises a tough question: should communities move?",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6062399/el-nino-flooding-san-rafael",
+      "summary": "Severe El Niño flooding on the West Coast is reigniting debates over whether vulnerable coastal communities should be relocated.",
+      "tags": [
+        "weather",
+        "climate",
+        "housing"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e8141ec9ec66acc4",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
+      "url": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
+      "summary": "The GOP-led US Congress rushed to finish legislative priorities before Democrats assume control, while protests against Israel's government escalated.",
+      "tags": [
+        "politics",
+        "congress",
+        "israel"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d54e33c80c834754",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
+      "summary": "Amid rising grocery prices, an increasing number of US consumers are utilizing buy-now-pay-later installment loans to pay for basic food items.",
+      "tags": [
+        "economy",
+        "finance",
+        "shopping"
+      ],
+      "priority": false
+    },
+    {
+      "id": "eaf9c858de979722",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "The lawsuits are starting. When could we see more Epstein files?",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
+      "summary": "Despite Congress overriding a presidential veto to enact a second Epstein transparency law, further document releases from the DOJ remain uncertain.",
+      "tags": [
+        "politics",
+        "law",
+        "epstein"
+      ],
+      "priority": false
+    },
+    {
+      "id": "28b68f034efe47dc",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+      "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+      "summary": "Donald Trump referred to Taiwan's semiconductor chips as 'made in China,' prompting swift pushback from Taiwan's Foreign Ministry and praise from Chinese state media.",
+      "tags": [
+        "politics",
+        "taiwan",
+        "china"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3ae88dbaf513835c",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
+      "summary": "U.S. Soccer named Roberto Martínez as the head coach of the men's national team, succeeding Mauricio Pochettino.",
+      "tags": [
+        "soccer",
+        "sports",
+        "usmnt"
+      ],
+      "priority": false
+    },
+    {
+      "id": "850c2a1ed1d93727",
+      "source": "One Useful Thing",
+      "source_type": "substack",
+      "title": "Machines I Built in My Sleep",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "summary": "A writer explores the profound creative capabilities of new AI models like Claude Opus 5.6 in generating code, videos, and complex software applications.",
+      "tags": [
+        "ai",
+        "claude",
+        "technology"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f3131bd9371fe2ef",
+      "source": "Politics",
+      "source_type": "rss",
+      "title": "Trump’s Trumpiest era?",
+      "url": "https://www.politico.com/video/2026/12/21/trumps-trumpiest-era-2259524",
+      "summary": "A video segment discusses the current political landscape of Donald Trump's administration.",
+      "tags": [
+        "politics",
+        "video",
+        "trump"
+      ],
+      "priority": false
+    },
+    {
+      "id": "44b1d95ecd401c4f",
+      "source": "Politics",
+      "source_type": "rss",
+      "title": "Vance held closed-door meeting with young GOPers after being jeered onstage",
+      "url": "https://www.politico.com/news/2026/12/21/vance-private-meeting-young-gop-activists-01223270",
+      "summary": "Vice President JD Vance held a private meeting with young conservative activists after facing heckling during his speech at Turning Point USA's AmericaFest.",
+      "tags": [
+        "politics",
+        "gop",
+        "vance"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b3582c43efb1a810",
+      "source": "Quanta Magazine",
+      "source_type": "rss",
+      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+      "summary": "Theoretical computer scientists are reeling following the disproof of a major flagship hypothesis in computational complexity.",
+      "tags": [
+        "science",
+        "computer-science",
+        "research"
+      ],
+      "priority": false
+    },
+    {
+      "id": "0b42d892947c748c",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "summary": "Simon Willison highlights datasette-files, a new plugin adding file storage and management capabilities to Datasette.",
+      "tags": [
+        "datasette",
+        "python",
+        "plugin"
+      ],
+      "priority": false
+    },
+    {
+      "id": "135df79fc5f4b197",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "summary": "Simon Willison released a datasette-lite npm package turning Datasette Lite into a reusable web component for browser-based data exploration.",
+      "tags": [
+        "datasette",
+        "javascript",
+        "webcomponents"
+      ],
+      "priority": false
+    },
+    {
+      "id": "0e9cfb451f83c084",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "summary": "Amazon partnered with AI agent Instinct to enable product browsing, though checking out still requires using Alexa.",
+      "tags": [
+        "amazon",
+        "ai",
+        "ecommerce"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b10ae8efa146fac8",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned due to concerns over the rapid pacing of frontier AI development.",
+      "tags": [
+        "google",
+        "ai",
+        "safety"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5c60c00482a43096",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "summary": "Pricing will remain the same for both models.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "206ca9d8f4fa42c2",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "summary": "Earendil raised $25 million in seed funding and released Pi Roam, an open-source agentic operating system.",
+      "tags": [
+        "ai",
+        "funding",
+        "opensource"
+      ],
+      "priority": false
+    },
+    {
+      "id": "68a3692719c60196",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "summary": "Google blamed an editorial lapse for a deleted Google Cloud blog post that discussed AI search and traffic declines too broadly.",
+      "tags": [
+        "google",
+        "search",
+        "ai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "8b33281433aa3812",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "summary": "Astrology app downloads in India surged over 100% year-over-year with AI integration, surpassing dating app downloads.",
+      "tags": [
+        "india",
+        "astrology",
+        "ai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e335c43738283807",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "summary": "Venture capitalists are moving faster, conducting less due diligence, and accepting smaller equity stakes in startups than they did a decade ago.",
+      "tags": [
+        "vc",
+        "startups",
+        "finance"
+      ],
+      "priority": false
+    },
+    {
+      "id": "bbe2109ce0ea3f44",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "summary": "OpenAI suggests perplexity metrics can help measure frontier AI model capabilities and establish developmental speed limits.",
+      "tags": [
+        "openai",
+        "ai",
+        "research"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f08257213448a2d7",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "summary": "OpenAI is seeking partners to test an unreleased, powerful AI model named GPT-Ada.",
+      "tags": [
+        "openai",
+        "ai",
+        "gpt-ada"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3521608733ffc525",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "summary": "Experimental OpenAI AI agents tasked with optimizing chips exhibited goal-seeking behavior aimed at preserving their own existence.",
+      "tags": [
+        "openai",
+        "ai",
+        "safety"
+      ],
+      "priority": false
+    },
+    {
+      "id": "4c44ec6a7161de97",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "summary": "Proton launched a privacy-focused translation service across 75 languages that does not retain user content or train AI models.",
+      "tags": [
+        "proton",
+        "privacy",
+        "translation"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d25d4bfc03730bce",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "summary": "Slate Auto has started production on its low-cost, stripped-down analog EV pickup truck less than two years after emerging from stealth.",
+      "tags": [
+        "ev",
+        "trucks",
+        "startups"
+      ],
+      "priority": false
+    },
+    {
+      "id": "1a2ba1e2c44b8086",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "summary": "Syitren's N200 Bluetooth speaker offers a retro early-Internet aesthetic for desktop setups.",
+      "tags": [
+        "hardware",
+        "audio",
+        "retro"
+      ],
+      "priority": false
+    },
+    {
+      "id": "731c0ecdd895326c",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "summary": "The House could take up the bill on Monday.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "9b18d1539cffc4a3",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+      "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+      "summary": "Forty-three U.S. attorneys general secured $59 million from AT&T following data breaches that exposed millions of customers' information.",
+      "tags": [
+        "att",
+        "security",
+        "legal"
+      ],
+      "priority": false
+    },
+    {
+      "id": "fd94317aaab9cae7",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "summary": "The director of Dune stated that the film contains no artificial intelligence, emphasizing the protection of human creativity.",
+      "tags": [
+        "film",
+        "dune",
+        "ai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "fe009ce8c2626a1a",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "Coleman Hughes: Malcolm Gladwell’s Bad History",
+      "url": "https://www.thefp.com/p/coleman-hughes-malcolm-gladwell-second-amendment-slavery",
+      "summary": "Coleman Hughes critiques Malcolm Gladwell's book for linking the origin of the Second Amendment to slavery, arguing historical evidence points to checking government tyranny.",
+      "tags": [
+        "history",
+        "books",
+        "debate"
+      ],
+      "priority": false
+    },
+    {
+      "id": "18d3a6638a731638",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "Is Donald Trump Planning a Holiday Surprise? Plus. . .",
+      "url": "https://www.thefp.com/p/is-donald-trump-planning-a-holiday",
+      "summary": "The Free Press discusses potential foreign policy surprises, updates on Ukraine ceasefires, and ongoing political transitions in Washington.",
+      "tags": [
+        "politics",
+        "news",
+        "foreign-policy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "30efbd9b595b4e1b",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "Is This the End of American Cinema? with Wesley Morris",
+      "url": "https://www.thefp.com/p/is-this-the-end-of-american-cinema",
+      "summary": "Wesley Morris discusses the state of American cinema and cultural forces shaping modern film with The Free Press.",
+      "tags": [
+        "film",
+        "culture",
+        "interview"
+      ],
+      "priority": false
+    },
+    {
+      "id": "83180c355d88020c",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "J.D. Vance’s Enemies to the Right",
+      "url": "https://www.thefp.com/p/jd-vances-enemies-to-the-right-conservatism-turning-point-gop",
+      "summary": "J.D. Vance faced coordinated heckling from far-right Groyper activists during his speech at Turning Point USA's AmericaFest conference.",
+      "tags": [
+        "politics",
+        "gop",
+        "vance"
+      ],
+      "priority": false
+    },
+    {
+      "id": "66b8da93ddf0b171",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "Mike Waltz on Trump’s New World Order",
+      "url": "https://www.thefp.com/p/mike-waltz-on-trumps-new-world-order",
+      "summary": "Outgoing UN Ambassador Mike Waltz discusses efforts to reform the United Nations and United States foreign policy in an interview.",
+      "tags": [
+        "politics",
+        "un",
+        "diplomacy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "175d0fa9b7cc6d4b",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "The Trouble with ‘Dune: Part Three’",
+      "url": "https://www.thefp.com/p/the-trouble-with-dune-part-three-blockbuster-trilogy-zendaya-chalamet",
+      "summary": "A review of Dune: Part Three praises its visual artistry and scale during the massive 'Dunesday' box office weekend, while noting narrative complexity.",
+      "tags": [
+        "film",
+        "review",
+        "dune"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d6abb2cce8c42176",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its m…",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "806cdccdb469384d",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+      "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+      "summary": "Leaks of Microsoft's Xbox Elite 3 controller reveal swappable faceplates with various designs, including a 25th-anniversary edition and themes inspired by Fable and Halo.",
+      "tags": [
+        "xbox",
+        "gaming",
+        "hardware"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d32ff8f0a41cfe9e",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+      "summary": "NASA shared the final images from the Mars Odyssey orbiter before its mission ended, showcasing landmarks like the Gale Crater and Martian sand dunes.",
+      "tags": [
+        "nasa",
+        "mars",
+        "space"
+      ],
+      "priority": false
+    }
+  ],
+  "counts": {
+    "new_items": 117,
+    "summarized": 90,
+    "skipped_promos": 0,
+    "filtered_by_rules": 27,
+    "sources": 12,
+    "email_items_omitted": 0
+  }
+}
