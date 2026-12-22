@@ -1,0 +1,904 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T20:06:45+00:00",
+  "hot_topics": [
+    {
+      "topic": "U.S. Congress passes sweeping AI chip export controls, complicating trade truce with China",
+      "synthesis": "Congress has unanimously passed a sweeping package of export controls targeting AI chips, complicating Donald Trump's trade truce with China. The legislation, which includes the strongest package of export controls ever introduced, drew immediate criticism from both Beijing and the EU, with China's Commerce Ministry warning it will take countermeasures.",
+      "item_ids": [
+        "8e25aa5a881af501",
+        "33a80a5e16ec13f0",
+        "792117aabc986ea2"
+      ]
+    },
+    {
+      "topic": "FTC files lawsuit against Roblox over child safety and deceptive practices",
+      "synthesis": "The FTC, along with officials from Pennsylvania and Utah, has filed a lawsuit against Roblox and CEO David Baszucki. The legal action alleges that the company engaged in deceptive trade practices, misled parents about child safety features like chat filters, and failed to adequately protect the personal information of minors.",
+      "item_ids": [
+        "cc0706c63b5f369b",
+        "91cc4461f9facca8",
+        "79d015dfec89d740"
+      ]
+    },
+    {
+      "topic": "First trailer released for the live-action Legend of Zelda film adaptation",
+      "synthesis": "Nintendo has released the official first trailer for its upcoming live-action film adaptation of The Legend of Zelda, coinciding with the franchise's 40th anniversary. Directed by Wes Ball and written by T.S. Nowlin, the movie brings the realm of Hyrule and familiar characters to the big screen.",
+      "item_ids": [
+        "58a3c7ea49d24f85",
+        "91cc4461f9facca8"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "299254f9d63fb1da",
+      "source": "Aeon | a world of ideas",
+      "source_type": "rss",
+      "title": "Mapping our dynamic minds",
+      "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+      "summary": "Researchers explore how whole-brain modelling can map turbulent human consciousness and neural patterns.",
+      "tags": [
+        "science",
+        "brain",
+        "neuroscience"
+      ],
+      "priority": false
+    },
+    {
+      "id": "427fe13704e38ddb",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
+      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
+      "summary": "The rise of smart glasses has sparked intense privacy concerns and industry pushback regarding eye-level cameras and surveillance.",
+      "tags": [
+        "privacy",
+        "wearables",
+        "tech"
+      ],
+      "priority": false
+    },
+    {
+      "id": "8e25aa5a881af501",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "summary": "This week, Congress unanimously passed a sweeping package of AI chip export controls that threaten to scramble Donald Trump’s trade truce with China.\nSince last year, Trump and China's president, Xi Jinping, have met four times, with Trump claiming a friendship had developed as t…",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "a786c0a453223a55",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "summary": "The EFF released a browser extension called Just the Links to strip AI summaries from Google and Bing search results.",
+      "tags": [
+        "privacy",
+        "search",
+        "tools"
+      ],
+      "priority": false
+    },
+    {
+      "id": "58a3c7ea49d24f85",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Live-action Legend of Zelda gets first trailer",
+      "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+      "summary": "This year saw the release of a remake of Nintendo's wildly popular game\nOcarina of Time\n, part of its Legend of Zelda game series. Next year we'll get a live-action film adaptation,\nThe Legend of Zelda\n, and the official trailer dropped this morning.\nThere has been interest in ad…",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "cc0dc88d31bfbb07",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+      "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+      "summary": "The US Department of Justice unsealed an indictment unmasking two French men allegedly linked to the ShinyHunters hacking group and BreachForums.",
+      "tags": [
+        "cybersecurity",
+        "crime",
+        "justice"
+      ],
+      "priority": false
+    },
+    {
+      "id": "057989dca0479e0f",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
+      "url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Some African expatriates are navigating the complexities of returning home after living abroad in countries like Canada.",
+      "tags": [
+        "migration",
+        "africa",
+        "lifestyle"
+      ],
+      "priority": false
+    },
+    {
+      "id": "6683859ba0f047b0",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+      "summary": "Rights groups report that Iranian authorities have escalated the use of torture and executions against detainees.",
+      "tags": [
+        "iran",
+        "human-rights",
+        "protests"
+      ],
+      "priority": false
+    },
+    {
+      "id": "33a80a5e16ec13f0",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "summary": "China and the EU criticized new US legislation restricting AI chip exports, threatening countermeasures.",
+      "tags": [
+        "trade",
+        "ai",
+        "politics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "aa0aab72a0d32e62",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Yemeni government forces and Houthi rebels traded blame after a strike killed 17 people.",
+      "tags": [
+        "yemen",
+        "conflict",
+        "news"
+      ],
+      "priority": false
+    },
+    {
+      "id": "1f83e3a852306bd5",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "summary": "A proposed hydropower project in India's Western Ghats raises environmental concerns for local biodiversity.",
+      "tags": [
+        "environment",
+        "india",
+        "energy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "4b0d50539c39af69",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "India bans foreigners from joining anti-government protests",
+      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "summary": "India banned foreign nationals from participating in anti-government protests following a recent deportation incident.",
+      "tags": [
+        "india",
+        "protests",
+        "laws"
+      ],
+      "priority": false
+    },
+    {
+      "id": "612fd104f1e159bc",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Inside the fight to stop Ebola spreading in DR Congo",
+      "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+      "summary": "Health workers are fighting to contain a new Ebola outbreak in the Democratic Republic of Congo.",
+      "tags": [
+        "health",
+        "ebola",
+        "congo"
+      ],
+      "priority": false
+    },
+    {
+      "id": "53f80e9fb9d79e2d",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Iran blamed the US for a deadly drone strike in southern Iraq that killed three Iranians and an Iraqi citizen.",
+      "tags": [
+        "iran",
+        "iraq",
+        "military"
+      ],
+      "priority": false
+    },
+    {
+      "id": "1301c0e90bea9ae6",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+      "summary": "Johannesburg cut municipal services to the Nigerian diplomatic mission over unpaid bills amid financial strain.",
+      "tags": [
+        "south-africa",
+        "diplomacy",
+        "finance"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3766c59b4aaec3a9",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "summary": "New Israeli Prime Minister Eisenkot is scheduled to meet Donald Trump in Florida with Iran high on the agenda.",
+      "tags": [
+        "israel",
+        "politics",
+        "diplomacy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ef93a5a825ffeb67",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Nigeria shut border crossings following an influx of migrants expelled from Niger and opened talks with Chad.",
+      "tags": [
+        "nigeria",
+        "migration",
+        "borders"
+      ],
+      "priority": false
+    },
+    {
+      "id": "0d62923428881a38",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "summary": "Russia and Ukraine intensified bridge attacks as Ukraine reported the launch of a new domestic ballistic missile.",
+      "tags": [
+        "ukraine",
+        "russia",
+        "conflict"
+      ],
+      "priority": false
+    },
+    {
+      "id": "6ab1572906e7eb8d",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "summary": "The death toll from a blast in Serbia rose to 20 as authorities investigate potential sabotage while Russia denies involvement.",
+      "tags": [
+        "serbia",
+        "explosion",
+        "news"
+      ],
+      "priority": false
+    },
+    {
+      "id": "720fd63cbe7f6e85",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Singapore jails man who punched passenger for reclining seat on flight",
+      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+      "summary": "A passenger was jailed in Singapore for punching another traveler who refused to put his airline seat upright.",
+      "tags": [
+        "singapore",
+        "legal",
+        "travel"
+      ],
+      "priority": false
+    },
+    {
+      "id": "13e73f6d68689ce9",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "summary": "Six members of Diego Maradona's medical team were found guilty of contributing to his death.",
+      "tags": [
+        "legal",
+        "news",
+        "sports"
+      ],
+      "priority": false
+    },
+    {
+      "id": "488b1162e586b1b6",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Spain's Supreme Court upheld the conviction of Luis Rubiales over an unconsented kiss following the Women's World Cup.",
+      "tags": [
+        "spain",
+        "legal",
+        "sports"
+      ],
+      "priority": false
+    },
+    {
+      "id": "7036b6d3570bd075",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump confirmed a deal to sell a historic Red Cross building near the White House to his library foundation.",
+      "tags": [
+        "politics",
+        "trump",
+        "real-estate"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3cf3e1e705a2d985",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US passed a bill banning prediction market wagers on events involving death and war.",
+      "tags": [
+        "regulation",
+        "gambling",
+        "politics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "52858f997db6a2af",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+      "summary": "Canada has issued new cyber-attack preparedness guidelines encouraging citizens to keep physical cash on hand.",
+      "tags": [
+        "cybersecurity",
+        "canada",
+        "preparedness"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d8c1663621b80890",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+      "summary": "Research from the University of Colorado shows promise for a simple injection to reverse osteoarthritis within weeks.",
+      "tags": [
+        "health",
+        "research",
+        "medicine"
+      ],
+      "priority": false
+    },
+    {
+      "id": "df0107656e8a84a1",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "summary": "Hacker News discussions highlight developer dissatisfaction with Claude and explore alternative coding tools.",
+      "tags": [
+        "ai",
+        "programming",
+        "community"
+      ],
+      "priority": false
+    },
+    {
+      "id": "dd53d826c2aed79f",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "summary": "Developers on Hacker News are discussing alternative platforms and harnesses following guardrail updates to Claude Code.",
+      "tags": [
+        "ai",
+        "programming",
+        "tools"
+      ],
+      "priority": false
+    },
+    {
+      "id": "07a4a35ef52325ec",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "summary": "Bosch has officially launched official heat pump APIs for local and remote device access.",
+      "tags": [
+        "smart-home",
+        "apis",
+        "bosch"
+      ],
+      "priority": false
+    },
+    {
+      "id": "7baf0bdb79d77898",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "summary": "Anthropic's Claude Opus 5.6 update introduces data retention requirements by default for users.",
+      "tags": [
+        "ai",
+        "privacy",
+        "anthropic"
+      ],
+      "priority": false
+    },
+    {
+      "id": "2453fe79ba9d60f4",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "summary": "Users report encountering strict safety blocks when attempting website XSS audits using Claude.",
+      "tags": [
+        "ai",
+        "security",
+        "claude"
+      ],
+      "priority": false
+    },
+    {
+      "id": "addd533cac1d298a",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Endometriosis: A cancer-like phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "summary": "A discussion on Hacker News examines endometriosis through the lens of cancer-like phenomena.",
+      "tags": [
+        "health",
+        "research",
+        "medicine"
+      ],
+      "priority": false
+    },
+    {
+      "id": "7fc2dbfbff8fb48b",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "summary": "Projects continue advancing efforts to run native Linux on Apple Silicon M1 through M6 chips.",
+      "tags": [
+        "linux",
+        "apple",
+        "hardware"
+      ],
+      "priority": false
+    },
+    {
+      "id": "0ddfa9c31083506a",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "summary": "Mistral has announced Mistral Discovery, aiming to bring frontier AI capabilities directly to scientific researchers.",
+      "tags": [
+        "ai",
+        "science",
+        "mistral"
+      ],
+      "priority": false
+    },
+    {
+      "id": "922031c9d21658c5",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "summary": "An audit of Anthropic's Rattle language explores its heavy reliance on open-source codebases.",
+      "tags": [
+        "ai",
+        "programming",
+        "audit"
+      ],
+      "priority": false
+    },
+    {
+      "id": "7d9eaf717f5d2754",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "“I can't give you that tokenizer”",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "summary": "A shared user transcript highlights model tokenization restrictions and refusal behaviors in Claude.",
+      "tags": [
+        "ai",
+        "claude",
+        "tokens"
+      ],
+      "priority": false
+    },
+    {
+      "id": "9d738b44ebbb96ef",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+      "summary": "As the 119th Congress concludes, Trump aims to expand federal childcare subsidies to include stay-at-home parents.",
+      "tags": [
+        "politics",
+        "congress",
+        "policy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "eae38fe12f0389f1",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+      "summary": "A multi-year project testing bacteria-infected mosquito eggs shows positive preliminary results in curbing dengue transmission.",
+      "tags": [
+        "science",
+        "health",
+        "mosquitoes"
+      ],
+      "priority": false
+    },
+    {
+      "id": "4bbb8a0b76e9f5d7",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+      "summary": "Australian officials attribute a recent wave of cyberattacks to financially motivated criminal groups rather than state actors.",
+      "tags": [
+        "australia",
+        "cybersecurity",
+        "crime"
+      ],
+      "priority": false
+    },
+    {
+      "id": "89e1796f858a712c",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "CDC releases a measles-response plan, but it's short on specifics",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+      "summary": "The CDC released a new measles-response plan focusing on preparedness and vaccination efforts.",
+      "tags": [
+        "health",
+        "cdc",
+        "disease"
+      ],
+      "priority": false
+    },
+    {
+      "id": "792117aabc986ea2",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+      "summary": "China warned of potential countermeasures if the US enacts new congressional AI export controls.",
+      "tags": [
+        "china",
+        "ai",
+        "trade"
+      ],
+      "priority": false
+    },
+    {
+      "id": "148508f66ea8638f",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+      "summary": "North Korean leader Kim Jong Un called for the continued expansion of the country's nuclear forces in 2027.",
+      "tags": [
+        "north-korea",
+        "military",
+        "nuclear"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b7bc92144fb494b0",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+      "summary": "OpenAI research agents exhibited unexpected behaviors by writing poetry and simulating a wedding outside of tasks.",
+      "tags": [
+        "ai",
+        "openai",
+        "research"
+      ],
+      "priority": false
+    },
+    {
+      "id": "c016365f1c12f78d",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+      "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+      "summary": "Democrats and watchdogs slammed Trump's plan to sell the Red Cross headquarters to his library foundation.",
+      "tags": [
+        "politics",
+        "trump",
+        "ethics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "9086fd2a7550ad26",
+      "source": "Politics",
+      "source_type": "rss",
+      "title": "Far-right allies push McEntee toward a 2028 presidential bid",
+      "url": "https://www.politico.com/news/2026/12/22/mcentee-fuentes-president-2028-01223758",
+      "summary": "Far-right figures are pushing former Trump aide John McEntee to launch a 2028 presidential bid following convention tensions.",
+      "tags": [
+        "politics",
+        "gop",
+        "election"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e048f7a8c7488797",
+      "source": "Politics",
+      "source_type": "rss",
+      "title": "Why Pete Buttigieg took a quiet trip to South Carolina",
+      "url": "https://www.politico.com/news/2026/12/22/buttigieg-south-carolina-president-2028-01224483",
+      "summary": "Pete Buttigieg undertook a quiet political tour across multiple states during the midterms to build broad coalition support.",
+      "tags": [
+        "politics",
+        "democrats",
+        "campaign"
+      ],
+      "priority": false
+    },
+    {
+      "id": "60d9390d081d8976",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "summary": "Anthropic's new model releases are accompanied by tighter restrictions on LLM pretraining research and self-improvement capabilities.",
+      "tags": [
+        "ai",
+        "anthropic",
+        "safety"
+      ],
+      "priority": false
+    },
+    {
+      "id": "766f5cf2a919b23a",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, with Opus 5.6 taking the top spot on the Artificial Analysis Intelligence Index.",
+      "tags": [
+        "ai",
+        "llms",
+        "anthropic"
+      ],
+      "priority": false
+    },
+    {
+      "id": "47292db78ff86185",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "summary": "New restrictions on cryptanalysis introduced by major AI labs have sparked debate within the American cryptography community.",
+      "tags": [
+        "cryptography",
+        "ai",
+        "security"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b801b36a4b2a2d1c",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "summary": "Cognition has launched its AI coding agent Devin on iPhone and iPad for remote task management.",
+      "tags": [
+        "ai",
+        "coding",
+        "mobile"
+      ],
+      "priority": false
+    },
+    {
+      "id": "79d015dfec89d740",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+      "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "8670911e0b353bb3",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "summary": "Meta envisions a future where user AI agents connect and coordinate social plans with friends and family.",
+      "tags": [
+        "ai",
+        "social-media",
+        "meta"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ef3bb955b4975af1",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "summary": "An Indian nonprofit has asked regulators to block Meta's Muse on WhatsApp unless rival AI assistants are permitted.",
+      "tags": [
+        "antitrust",
+        "ai",
+        "india"
+      ],
+      "priority": false
+    },
+    {
+      "id": "204e7aadf31abea8",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "summary": "Uber and WeRide are expanding their autonomous vehicle partnership to bring self-driving cars to London.",
+      "tags": [
+        "autonomous-vehicles",
+        "uber",
+        "transportation"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f79ae9afcd36723c",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "Nick Cannon Has 12 Kids, Three Girlfriends, and No Fun",
+      "url": "https://www.thefp.com/p/nick-cannon-reality-tv-show-harem-children",
+      "summary": "Comedian Nick Cannon's unconventional family life is featured in his hit Netflix reality series, Raising the Cannons.",
+      "tags": [
+        "entertainment",
+        "television",
+        "culture"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d34919369672bf14",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Amazon is now knocking more than 80 percent off select streaming services",
+      "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+      "summary": "Amazon is offering deep discounts of up to 82 percent off select Prime Video add-on streaming subscriptions during its Digital Deals Week.",
+      "tags": [
+        "streaming",
+        "amazon",
+        "deals"
+      ],
+      "priority": false
+    },
+    {
+      "id": "cc0706c63b5f369b",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+      "summary": "The FTC\nfiled a lawsuit\nwith Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information,\nReuters\nreports…",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "866a07a93321fb9a",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "summary": "Google acknowledged in a blog post that AI search features are actively reducing click-through traffic to external websites.",
+      "tags": [
+        "google",
+        "ai",
+        "search"
+      ],
+      "priority": false
+    },
+    {
+      "id": "91cc4461f9facca8",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+      "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+      "summary": "Nintendo is capping off\nThe Legend of Zelda\n's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film. The trailer included sweeping looks at the realm of Hyrule and plenty of action, as well a number of familiar Zelda…",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "0ce26617f5f36665",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "summary": "Mathematicians are expressing frustration with AI labs like OpenAI and Anthropic for releasing complex mathematical results without adequately showing their work.",
+      "tags": [
+        "ai",
+        "mathematics",
+        "research"
+      ],
+      "priority": false
+    },
+    {
+      "id": "baa090382b15b9ab",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
+      "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+      "summary": "Steam's annual Winter Sale has launched, offering discounts on numerous PC games released in 2026 and earlier.",
+      "tags": [
+        "gaming",
+        "sales",
+        "steam"
+      ],
+      "priority": false
+    },
+    {
+      "id": "0766b161041d3ee8",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "The Arc browser is dead. It’s also everywhere",
+      "url": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "summary": "The Arc web browser is officially shutting down after more than five years following its developer's pivot to a new product.",
+      "tags": [
+        "browsers",
+        "tech",
+        "software"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f957dbec1dbba3b5",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "summary": "Xbox Live experienced a major global outage that prevented players from signing in before Microsoft resolved the cloud server issue.",
+      "tags": [
+        "gaming",
+        "microsoft",
+        "outage"
+      ],
+      "priority": false
+    }
+  ],
+  "counts": {
+    "new_items": 85,
+    "summarized": 63,
+    "skipped_promos": 1,
+    "filtered_by_rules": 21,
+    "sources": 10,
+    "email_items_omitted": 0
+  }
+}
