@@ -1,0 +1,714 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T19:44:18+00:00",
+  "hot_topics": [
+    {
+      "topic": "Dutch court bans sales of Meta smart glasses",
+      "synthesis": "A Dutch court has ordered Meta to halt sales of its smart glasses in the Netherlands due to privacy violations under Europe's GDPR regulations, specifically concerning unconsented recordings and data collection. Meta plans to appeal the decision, claiming the ruling is based on an incorrect assessment of its privacy features.",
+      "item_ids": [
+        "0fc2635e987c8c5e",
+        "20d9288d25f88f5f",
+        "9eec30776f741108",
+        "a88af2fb46455079"
+      ]
+    },
+    {
+      "topic": "Ukraine-Russia Christmas ceasefire",
+      "synthesis": "A temporary 48-hour Christmas ceasefire between Russian and Ukrainian forces has gone into effect, with both sides reporting a relative calm in most sectors despite mutual accusations of minor violations. Leaders from both nations have acknowledged the brief de-escalation as international observers monitor the situation.",
+      "item_ids": [
+        "9bcf8cb8ed45d18f",
+        "d32e5d642947e34c",
+        "340b7f56d31bca53",
+        "10890863b29765ff"
+      ]
+    },
+    {
+      "topic": "Deadly suicide bombing at a Pakistan funeral",
+      "synthesis": "A suicide bomber detonated an explosive vest among mourners attending a funeral in northwestern Pakistan's Khyber Pakhtunkhwa province. The attack resulted in at least 19 to 27 fatalities and wounded around 20 others, marking one of the deadliest incidents in the region in recent years.",
+      "item_ids": [
+        "fb3e7e406043f9ff",
+        "b28d54fd8f7465f9"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "c4864d0f4459a63e",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "summary": "Ryan Reynolds has teamed up with National Geographic again for a three-part docuseries titled Animal Oddballs, highlighting unconventional creatures with his trademark edgy humor.",
+      "tags": [
+        "television",
+        "documentary",
+        "nature"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a09229a3e2d84ba8",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "In Memoriam: Our top 12 Clint Eastwood films",
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "summary": "Legendary actor and director Clint Eastwood has passed away at the age of 96 at his ranch in Carmel, California.",
+      "tags": [
+        "film",
+        "obituary",
+        "culture"
+      ],
+      "priority": false
+    },
+    {
+      "id": "c56704ae3827bd90",
+      "source": "Ars Technica",
+      "source_type": "rss",
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "summary": "Tech hardware in 2026 often prioritized enterprise demands and carried prohibitive price tags that failed to justify their novelty for everyday users.",
+      "tags": [
+        "hardware",
+        "gadgets",
+        "tech"
+      ],
+      "priority": false
+    },
+    {
+      "id": "10890863b29765ff",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "fb3e7e406043f9ff",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "1e4bd914a3b47803",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Parts of New South Wales are experiencing rare summer snow flurries, raising prospects for a white Christmas on the Australian mainland.",
+      "tags": [
+        "weather",
+        "australia",
+        "climate"
+      ],
+      "priority": false
+    },
+    {
+      "id": "337ace3cacd996ef",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "48c1afdb67663a3f",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+      "summary": "In Japan, celebrating Christmas traditions often involves unique customs like eating fried chicken and strawberry cake.",
+      "tags": [
+        "culture",
+        "japan",
+        "holidays"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e5cc4b0283c43182",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "summary": "NASA's Chandra Observatory captured an image of the Christmas Tree star cluster shining through interstellar gas and dust.",
+      "tags": [
+        "space",
+        "nasa",
+        "astronomy"
+      ],
+      "priority": false
+    },
+    {
+      "id": "923e70a48b2c9c02",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The death toll from a massive landslide triggered by heavy rains in Peru has risen as rescue and recovery efforts continue.",
+      "tags": [
+        "peru",
+        "disaster",
+        "weather"
+      ],
+      "priority": false
+    },
+    {
+      "id": "91aaae6ea5ee7a34",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+      "summary": "A prominent 40-year-old Zimbabwean anti-sanctions activist was shot and killed in South Africa.",
+      "tags": [
+        "zimbabwe",
+        "south-africa",
+        "crime"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a88af2fb46455079",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "87e2b8c630709d59",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+      "summary": "A Singapore bus driver was shot dead by police following a dramatic expressway chase that damaged dozens of vehicles and injured 21 people.",
+      "tags": [
+        "singapore",
+        "police",
+        "crime"
+      ],
+      "priority": false
+    },
+    {
+      "id": "cf670bd5b2b83455",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "summary": "A South Korean court confirmed a $700 million settlement, concluding a prolonged high-profile divorce proceeding for the SK Group chairman.",
+      "tags": [
+        "law",
+        "business",
+        "south-korea"
+      ],
+      "priority": false
+    },
+    {
+      "id": "aad5a99d3f5baf88",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The United States and China have agreed to extend their bilateral trade truce by an additional six months.",
+      "tags": [
+        "trade",
+        "china",
+        "us"
+      ],
+      "priority": false
+    },
+    {
+      "id": "781347fee1c3137a",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "summary": "Former Bangladeshi leader Sheikh Hasina's pledge to return to the country despite facing a death sentence has sparked political division.",
+      "tags": [
+        "bangladesh",
+        "politics",
+        "law"
+      ],
+      "priority": false
+    },
+    {
+      "id": "9bcf8cb8ed45d18f",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "37567883bec013a4",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "summary": "A developer successfully built an Arm Hackintosh featuring a Metal driver for AMD RDNA3 graphics processing units.",
+      "tags": [
+        "hardware",
+        "macos",
+        "amd"
+      ],
+      "priority": false
+    },
+    {
+      "id": "9eec30776f741108",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire...\nComments URL:\nhttps://news.ycombinator.com/item?id=51036098\nPoints: 436\n# Comments: 900",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "f9a2f32be26996b1",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "summary": "Nvidia CEO Jensen Huang announced that the company is expanding to become a frontier artificial intelligence model developer.",
+      "tags": [
+        "nvidia",
+        "ai",
+        "business"
+      ],
+      "priority": false
+    },
+    {
+      "id": "8980c9ed2c0d34a5",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "summary": "Devin AI published a comparative analysis contrasting Neon and Opus to uncover performance traits not captured by standard benchmarks.",
+      "tags": [
+        "ai",
+        "benchmarks",
+        "coding"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3d38b3de809c0b47",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "summary": "Fermion Research released Neutrino-2, a 26-billion parameter reasoning model packed into a 4.8 GB footprint.",
+      "tags": [
+        "ai",
+        "models",
+        "research"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3abf4a12c1c90ffe",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "summary": "Researchers have developed a new diagnostic technology capable of detecting four deadly diseases from a small blood sample within an hour.",
+      "tags": [
+        "health",
+        "science",
+        "technology"
+      ],
+      "priority": false
+    },
+    {
+      "id": "081e496e95616a9f",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "summary": "Backers of open-source artificial intelligence are organizing in Washington to prepare for upcoming regulatory policy battles.",
+      "tags": [
+        "ai",
+        "policy",
+        "open-source"
+      ],
+      "priority": false
+    },
+    {
+      "id": "093d177a48c5525d",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "summary": "A developer created a 3D reconstruction of 5.3 kilometers of the Berlin Wall featuring its 1984 graffiti.",
+      "tags": [
+        "3d",
+        "history",
+        "web"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a0b4578f1a075d0d",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "summary": "A reconstruction of the melody ROM dump from a 1980s chip playing Christmas tunes was shared on Hacker News.",
+      "tags": [
+        "retro",
+        "hardware",
+        "programming"
+      ],
+      "priority": false
+    },
+    {
+      "id": "340b7f56d31bca53",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+      "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.\n(Image credit: Joseph Prezioso)",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "10701fda66d81d7c",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
+      "summary": "Frankie Valli, the falsetto-voiced frontman of The Four Seasons whose life inspired the musical Jersey Boys, has died at age 90.",
+      "tags": [
+        "music",
+        "obituary",
+        "culture"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d32e5d642947e34c",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+      "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.\n(Image credit: Evgeniy Maloletka)",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "ea9cc5de734c5f74",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+      "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+      "summary": "Cities like New York are utilizing low-cost municipal fixes, such as rain gardens and raised subway steps, to mitigate heavy rain and flood damage.",
+      "tags": [
+        "urban-planning",
+        "infrastructure",
+        "climate"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b28d54fd8f7465f9",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+      "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.\n(Image credit: Muhammad Sajjad)",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "8ec05975f93046c4",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+      "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+      "summary": "The Taliban's decree restricting polio vaccination roles exclusively to men has left female healthcare workers devastated.",
+      "tags": [
+        "afghanistan",
+        "health",
+        "politics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a3cdf098c9a17a7b",
+      "source": "Politics",
+      "source_type": "rss",
+      "title": "Poll: Americans are all over the place on who should run in 2028",
+      "url": "https://www.politico.com/news/2026/12/24/poll-voter-splits-2028-electability-ideology-01227066",
+      "summary": "A new Politico poll reveals deep ideological divisions and strategic disagreements among both MAGA and Democratic voters regarding potential candidates for the 2028 presidential race.",
+      "tags": [
+        "politics",
+        "polling",
+        "elections"
+      ],
+      "priority": false
+    },
+    {
+      "id": "8e4a229442159dc3",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "summary": "Datasette Edit has launched as a browser-based tool utilizing WebAssembly to help users create, modify, and clean SQLite files with optional AI support.",
+      "tags": [
+        "databases",
+        "webassembly",
+        "ai"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ba6b661d4bc343f5",
+      "source": "Slow Boring",
+      "source_type": "substack",
+      "title": "The case for a “hardwired” A.I. pause",
+      "url": "https://www.slowboring.com/p/the-case-for-a-hardwired-ai-pause",
+      "summary": "An analysis discusses the complexities of pharmaceutical pricing policy and the challenges of balancing innovation incentives with consumer drug access.",
+      "tags": [
+        "policy",
+        "healthcare",
+        "economics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "20d9288d25f88f5f",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "1fdcf8b4695998ff",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "summary": "Maven Pet converts a dog collar into a fitness tracker that pairs with an AI chatbot to analyze vital signs.",
+      "tags": [
+        "pets",
+        "ai",
+        "wearables"
+      ],
+      "priority": false
+    },
+    {
+      "id": "14f48961b773db7b",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "summary": "The popular task management app Things has added integrations allowing users to interact with ChatGPT and Claude.",
+      "tags": [
+        "productivity",
+        "ai",
+        "apps"
+      ],
+      "priority": false
+    },
+    {
+      "id": "6c46f398777de4ef",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "summary": "Roblox has agreed to pay $75 million to settle a Texas child safety lawsuit, requiring the platform to implement stronger protections against online harms.",
+      "tags": [
+        "roblox",
+        "lawsuit",
+        "safety"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b431e6910fc5e353",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary": "OpenAI CEO Sam Altman has proposed creating a new federal agency, arguing that advanced AI safety requires direct government oversight.",
+      "tags": [
+        "ai",
+        "policy",
+        "regulation"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a35e7b6588837182",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "summary": "The growing ubiquity of AI offline has made the eccentricities of the tech industry increasingly wearing for observers.",
+      "tags": [
+        "ai",
+        "tech",
+        "culture"
+      ],
+      "priority": false
+    },
+    {
+      "id": "99aaefddb6897bf7",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "I Pray to a God I Do Not Know",
+      "url": "https://www.thefp.com/p/i-pray-to-a-god-i-do-not-know-judaism-faith-religion",
+      "summary": "An essay reflects on Jewish liturgy, faith, and the modern philosophical debates surrounding the existence of a divine creator.",
+      "tags": [
+        "religion",
+        "philosophy",
+        "judaism"
+      ],
+      "priority": false
+    },
+    {
+      "id": "9e263579978a5c70",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "The Day the Groypers Crashed Vance’s Party",
+      "url": "https://www.thefp.com/p/the-day-the-groypers-crashed-vances-maga-conservatism-election-2028",
+      "summary": "A Turning Point USA conference speech by JD Vance was disrupted by an unexpected group of young hecklers.",
+      "tags": [
+        "politics",
+        "conservatism",
+        "elections"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e06df4a54d72c4e2",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "Tough Love: My Stepmom Did Something Online I Can’t Forgive",
+      "url": "https://www.thefp.com/p/tough-love-my-stepmom-did-something",
+      "summary": "An essay explores a painful family estrangement sparked by political disagreements and social media interactions surrounding political violence.",
+      "tags": [
+        "politics",
+        "relationships",
+        "society"
+      ],
+      "priority": false
+    },
+    {
+      "id": "688fa352d7c9c1b3",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "What I Saw Behind Death’s Door",
+      "url": "https://www.thefp.com/p/what-i-saw-behind-deaths-door",
+      "summary": "Journalist Sebastian Junger shares his near-death experience following a sudden pancreatic artery aneurysm rupture.",
+      "tags": [
+        "health",
+        "personal-essay",
+        "death"
+      ],
+      "priority": false
+    },
+    {
+      "id": "cff328d93440f168",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "summary": "Aqara's feature-rich Thermostat Hub W200 is on sale for $119.99 through the end of the day, matching its all-time low.",
+      "tags": [
+        "smart-home",
+        "deals",
+        "gadgets"
+      ],
+      "priority": false
+    },
+    {
+      "id": "f9cad6fc4a7fe5e3",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "summary": "An unredacted court filing in a copyright lawsuit reveals Meta employees acknowledged that their AI answers risk driving traffic away from web publishers.",
+      "tags": [
+        "ai",
+        "meta",
+        "lawsuit"
+      ],
+      "priority": false
+    },
+    {
+      "id": "0fc2635e987c8c5e",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "summary": "A Dutch court today\nordered Meta\nto halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the camera…",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "7c73c5ccfdc1dd98",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "summary": "Rabbit has released OS3, an agentic operating system update designed to overhaul the poorly received R1 AI gadget.",
+      "tags": [
+        "ai",
+        "gadgets",
+        "software"
+      ],
+      "priority": false
+    },
+    {
+      "id": "c471a41422912af2",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+      "summary": "Tesla has delivered its first steering-wheel-less autonomous Cybercab to a private buyer in Austin, Texas.",
+      "tags": [
+        "tesla",
+        "autonomous-vehicles",
+        "transportation"
+      ],
+      "priority": false
+    },
+    {
+      "id": "119fafa8af5d5e00",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "summary": "The FCC is retroactively banning previously approved products from nine companies that sell DJI white-label cameras and drones.",
+      "tags": [
+        "fcc",
+        "drones",
+        "regulation"
+      ],
+      "priority": false
+    }
+  ],
+  "counts": {
+    "new_items": 80,
+    "summarized": 51,
+    "skipped_promos": 9,
+    "filtered_by_rules": 20,
+    "sources": 10,
+    "email_items_omitted": 0
+  }
+}
