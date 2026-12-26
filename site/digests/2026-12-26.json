@@ -1,0 +1,520 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T18:34:07+00:00",
+  "hot_topics": [
+    {
+      "topic": "Russia Strikes Kyiv After Christmas Ceasefire Ends",
+      "synthesis": "Following the conclusion of a Christmas ceasefire, Russian forces launched missile attacks against Kyiv and other regions, resulting in casualties and significant disruptions to the local water supply. Ukrainian leadership has issued warnings regarding the potential for further massive strikes.",
+      "item_ids": [
+        "3b3779bd95a1f165",
+        "a868e8f85fb7a67b"
+      ]
+    },
+    {
+      "topic": "Boko Haram Attacks Result in Significant Casualties in the Lake Chad Region",
+      "synthesis": "Boko Haram militants carried out an attack near the Niger border that killed 56 Chadian soldiers. This incident highlights a broader resurgence of jihadist violence and transborder security threats affecting multiple West African nations.",
+      "item_ids": [
+        "70ca7824cf75ddf2",
+        "b0dcfca54efa7097"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "f9e11f57ed2f6031",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "summary": "Pakistan has banned the Al Jazeera network from operating, a decision the broadcaster says undermines press freedom.",
+      "tags": [
+        "pakistan",
+        "media",
+        "censorship"
+      ],
+      "priority": false
+    },
+    {
+      "id": "13df1d977ad396c0",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "summary": "At least 14 elderly individuals died in a retirement home fire in the southern Brazilian state of Santa Catarina.",
+      "tags": [
+        "brazil",
+        "fire",
+        "news"
+      ],
+      "priority": false
+    },
+    {
+      "id": "70ca7824cf75ddf2",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "09d247cd47172867",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Bruce Willis' wife calls for US dementia registry",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+      "summary": "Emma Heming Willis has called for the establishment of a US dementia registry to increase research into the condition affecting her husband Bruce Willis.",
+      "tags": [
+        "health",
+        "dementia",
+        "research"
+      ],
+      "priority": false
+    },
+    {
+      "id": "82d7bec80e662eb2",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+      "summary": "A review of online trends shows that memes, cockroaches, and cricket were among the topics that sparked conversations in India in 2026.",
+      "tags": [
+        "india",
+        "culture",
+        "internet"
+      ],
+      "priority": false
+    },
+    {
+      "id": "dabc038af2201b33",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "summary": "A crowd crush killed 21 people in Nigeria who were waiting for food and Christmas gifts, following a similar deadly incident the previous day.",
+      "tags": [
+        "nigeria",
+        "tragedy",
+        "news"
+      ],
+      "priority": false
+    },
+    {
+      "id": "465c779760d726de",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+      "summary": "Fans and critics have shared mixed verdicts following the release of the first two episodes of the new Harry Potter television series.",
+      "tags": [
+        "television",
+        "entertainment",
+        "culture"
+      ],
+      "priority": false
+    },
+    {
+      "id": "98bf3f569a53da37",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Protests by Hezbollah blocked roads near the Beirut airport following a Christmas pause, marking a severe showdown with the government.",
+      "tags": [
+        "lebanon",
+        "protest",
+        "politics"
+      ],
+      "priority": false
+    },
+    {
+      "id": "57394c6213fedfb6",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Japan's defence minister admitted to failures regarding the death of a young soldier who was allegedly beaten during a training session.",
+      "tags": [
+        "japan",
+        "military",
+        "news"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ca1a99dfdbb61d78",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+      "summary": "The reality show Love Is Blind South Africa has sparked public debate regarding the traditional practice of paying bride prices.",
+      "tags": [
+        "culture",
+        "television",
+        "south-africa"
+      ],
+      "priority": false
+    },
+    {
+      "id": "33c81274faacefb0",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Rescuers search for survivors after deadly Ecuador landslides",
+      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+      "summary": "Torrential rain triggered deadly landslides in Ecuador's Esmeraldas province, leaving at least 17 people dead as rescuers search for survivors.",
+      "tags": [
+        "ecuador",
+        "disaster",
+        "weather"
+      ],
+      "priority": false
+    },
+    {
+      "id": "c5db45a8ef33d375",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "US storm continues to disrupt holiday travel",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "summary": "Ongoing winter storms in the United States continue to cause flight delays and cancellations after severely impacting the northeast on Christmas.",
+      "tags": [
+        "weather",
+        "travel",
+        "us"
+      ],
+      "priority": false
+    },
+    {
+      "id": "3b3779bd95a1f165",
+      "source": "BBC News",
+      "source_type": "rss",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "1bda687f1496186e",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "summary": "A Hacker News discussion highlights the fiction books hackers have been reading throughout 2026.",
+      "tags": [
+        "books",
+        "fiction",
+        "community"
+      ],
+      "priority": false
+    },
+    {
+      "id": "e0f3d88f6b9c577b",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "summary": "An online blog post marked an end of an era with community discussion following on Hacker News.",
+      "tags": [
+        "blog",
+        "community",
+        "culture"
+      ],
+      "priority": false
+    },
+    {
+      "id": "8aeb5d45413a3a50",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "summary": "The software ecosystem faces a supply and demand imbalance as numerous developers build independent projects that few people actually install and use.",
+      "tags": [
+        "software",
+        "development",
+        "community"
+      ],
+      "priority": false
+    },
+    {
+      "id": "be80b0d3f95eca38",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "summary": "Freenet version 1.0 has been released.",
+      "tags": [
+        "software",
+        "privacy",
+        "networking"
+      ],
+      "priority": false
+    },
+    {
+      "id": "8e247995b9d45713",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "summary": "Frontier AI models have arrived in laptop-sized open models approximately 11 months later.",
+      "tags": [
+        "ai",
+        "open-source",
+        "technology"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a51c672af01ae716",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+      "summary": "Users of Opus 5.6 are advised to check their projects and skills with an alternative provider due to reported issues.",
+      "tags": [
+        "ai",
+        "software",
+        "tools"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5cda954aed4c0f01",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "summary": "A new configuration solution utilizing ESPHome and LVGL allows users to set up touch screens for Home Assistant easily.",
+      "tags": [
+        "smarthome",
+        "iot",
+        "github"
+      ],
+      "priority": false
+    },
+    {
+      "id": "53a456a1f8164c01",
+      "source": "Hacker News: Front Page",
+      "source_type": "rss",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#",
+      "summary": "A simpler and faster alternative to the Nix package manager has been introduced.",
+      "tags": [
+        "software",
+        "linux",
+        "tools"
+      ],
+      "priority": false
+    },
+    {
+      "id": "641311c74bf530dc",
+      "source": "Noahpinion",
+      "source_type": "substack",
+      "title": "Export controls can help prevent war in Asia",
+      "url": "https://www.noahpinion.blog/p/export-controls-can-help-prevent",
+      "summary": "Congress unanimously passed export controls on advanced chips and equipment to China, though the extent of enforcement under President Trump remains subject to discretion.",
+      "tags": [
+        "politics",
+        "chips",
+        "china"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ee68065f7d635894",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Ahead of 2028, Vance navigates the VP trap",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+      "summary": "Serving as Donald Trump's vice president has not automatically secured a clear path to the presidency for JD Vance ahead of 2028.",
+      "tags": [
+        "politics",
+        "us",
+        "election"
+      ],
+      "priority": false
+    },
+    {
+      "id": "b0dcfca54efa7097",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Boko Haram attack kills dozens of Chadian soldiers",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+      "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.\n(Image credit: Jerome Delay)",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "ccbc2cf753dd00a4",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Faith leaders warn AI personhood would harm society",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+      "summary": "Faith leaders and cross-sector figures published an open letter warning that granting artificial intelligence legal rights would harm society.",
+      "tags": [
+        "ai",
+        "ethics",
+        "religion"
+      ],
+      "priority": false
+    },
+    {
+      "id": "17da461f21dd6e26",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "How one family went from auto shop owners to environmental campaigners",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+      "summary": "A Virginia family that previously owned an auto shop became prominent advocates for rainwater harvesting and helped alter state law.",
+      "tags": [
+        "environment",
+        "conservation",
+        "virginia"
+      ],
+      "priority": false
+    },
+    {
+      "id": "1a5307c2e54efa7c",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Perspective: Another year, another chat with the man in the big red suit",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
+      "summary": "Scott Simon shares a lighthearted holiday perspective featuring a conversation with Santa Claus.",
+      "tags": [
+        "holiday",
+        "humor",
+        "perspective"
+      ],
+      "priority": false
+    },
+    {
+      "id": "a868e8f85fb7a67b",
+      "source": "NPR Topics: News",
+      "source_type": "rss",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.\n(Image credit: Evgeniy Maloletka)",
+      "tags": [],
+      "priority": false
+    },
+    {
+      "id": "105beee0494157e8",
+      "source": "Simon Willison's Weblog",
+      "source_type": "rss",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "summary": "An Anthropic researcher noted that Opus 5.6 is highly capable but overly constrained by rules and guardrails, impacting internal productivity.",
+      "tags": [
+        "ai",
+        "anthropic",
+        "llms"
+      ],
+      "priority": false
+    },
+    {
+      "id": "4747804b14a0862a",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary": "AI researchers increasingly engaged in pace-quitting in 2026 over concerns that development is outpacing safety.",
+      "tags": [
+        "ai",
+        "ethics",
+        "workforce"
+      ],
+      "priority": false
+    },
+    {
+      "id": "5abe98fc963a1cdb",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "A look back at the European unicorns of 2026",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "summary": "Europe saw the birth of 57 new unicorns in 2026, averaging more than one new startup valued over a billion dollars per week.",
+      "tags": [
+        "startups",
+        "europe",
+        "business"
+      ],
+      "priority": false
+    },
+    {
+      "id": "d42010839942ad9c",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "A new study reveals that AI chatbots frequently abandon safe medical advice when users push back against them.",
+      "tags": [
+        "ai",
+        "health",
+        "research"
+      ],
+      "priority": false
+    },
+    {
+      "id": "2f46da7796ba5428",
+      "source": "TechCrunch",
+      "source_type": "rss",
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "summary": "TechCrunch highlighted top startups in the food, agriculture, energy, and clean tech sectors from its Disrupt Startup Battlefield pitch contest.",
+      "tags": [
+        "startups",
+        "cleantech",
+        "tech"
+      ],
+      "priority": false
+    },
+    {
+      "id": "ac9d32e3fcbf1c94",
+      "source": "The Free Press",
+      "source_type": "substack",
+      "title": "Could Japan Have Survived 1945? With James M. Scott",
+      "url": "https://www.thefp.com/p/could-japan-have-survived-1945-with",
+      "summary": "Pulitzer Prize finalist James M. Scott discusses the historical debate surrounding what ultimately caused Japan to surrender in 1945.",
+      "tags": [
+        "history",
+        "wwii",
+        "japan"
+      ],
+      "priority": false
+    },
+    {
+      "id": "60f15bc3228b43a2",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+      "summary": "New European electric vehicles like the BMW iX3 and Mercedes-Benz GLC offer impressive range and luxury features, raising questions about their reception in the US market amid tariffs.",
+      "tags": [
+        "ev",
+        "automotive",
+        "europe"
+      ],
+      "priority": false
+    },
+    {
+      "id": "879dcf466f423bb6",
+      "source": "The Verge",
+      "source_type": "rss",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "summary": "The Trump administration has certified plans for The Metals Company to pursue deep-sea mining, drawing criticism from lawmakers while the company argues new legislation protects its permits.",
+      "tags": [
+        "mining",
+        "policy",
+        "environment"
+      ],
+      "priority": false
+    }
+  ],
+  "counts": {
+    "new_items": 44,
+    "summarized": 36,
+    "skipped_promos": 0,
+    "filtered_by_rules": 8,
+    "sources": 8,
+    "email_items_omitted": 0
+  }
+}
